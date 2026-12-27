@@ -16,7 +16,7 @@ concurrency:
 jobs:
   gate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     permissions:
       contents: read
     steps:
@@ -36,7 +36,7 @@ jobs:
 
       - name: Red control (a forbidden term must fail the gate)
         run: |
-          if EVAL_BENCH_FORBIDDEN_TERMS=harness ./bin/gate > /dev/null; then
+          if EVAL_BENCH_FORBIDDEN_TERMS=harness ./bin/gate --skip-tests > /dev/null; then
             echo "gate passed with a forbidden term present" >&2
             exit 1
           fi

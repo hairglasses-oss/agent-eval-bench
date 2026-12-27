@@ -200,6 +200,7 @@ One real run (17 tasks x 10 seeds, 48 cells), the exact command, the table and w
 ```console
 $ ./bin/gate --json                                 # governance checks, node tests, python tests
 $ python3 -m unittest discover -s tests             # python tests only
+$ ./bin/gate --skip-tests                           # governance checks only, a few seconds
 ```
 
 The gate's governance tests are a Node script and need Node 20.11 or later; everything else is the Python standard library.
