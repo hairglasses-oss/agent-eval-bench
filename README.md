@@ -74,6 +74,8 @@ $ ./bin/eval-bench run ... --out runs/compact.json --apply     # writes only wit
 $ ./bin/eval-bench compare runs/truncate.json runs/compact.json
 ```
 
+`python3 tools/show_run.py runs/compact.json` prints a saved run (or a `team-run --out` report) one task or trial per line, with the verdict, steps and reviews; `--task`, `--outcome` and `--run` filter it. The bench stores per-task records only, not a step-by-step transcript, so that is all it can show.
+
 `--fail-if-worse` exits `2` when B loses more tasks than it wins with sign-test p below `--alpha` (default 0.05), so `ab` can gate a pull request. `compare` refuses runs made on different task sets (exit `4`).
 
 ### With a real model
