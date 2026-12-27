@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 GENERIC_HOME_USERS = {"user", "runner", "example", "dev", "alice", "bob"}
 EXTRA_TERMS = [t.strip().lower() for t in os.environ.get("EVAL_BENCH_FORBIDDEN_TERMS", "").split(",") if t.strip()]
+ALLOWED_GITHUB_FILES = {".github/workflows/ci.yml"}
 HOME_PATH = re.compile("/" + r"(?:home|Users)/([A-Za-z0-9._-]+)/")
 
 
@@ -65,13 +66,19 @@ def main() -> int:
     for dirpath, dirnames, filenames in os.walk(ROOT, followlinks=False):
         dirnames[:] = [d for d in dirnames if d not in (".git", "node_modules")]
         if ".github" in dirnames:
-            findings.append("unexpected_github_dir")
+            if Path(dirpath) != ROOT:
+                findings.append("unexpected_github_dir")
+            else:
+                for gp in sorted((ROOT / ".github").rglob("*")):
+                    rel = gp.relative_to(ROOT).as_posix()
+                    if gp.is_symlink() or (not gp.is_dir() and rel not in ALLOWED_GITHUB_FILES):
+                        findings.append(f"unexpected_github_file:{rel}")
         for fn in filenames:
             fp = Path(dirpath) / fn
             if fp.is_symlink():
                 findings.append(f"symlink_forbidden:{fp.name}")
                 continue
-            if fp.name in ("bin/gate", "gate") or fp.suffix in (".md", ".json", ".txt", ".mjs", ".py", ".sh"):
+            if fp.name in ("bin/gate", "gate") or fp.suffix in (".md", ".json", ".txt", ".mjs", ".py", ".sh", ".yml"):
                 try:
                     txt = fp.read_text(encoding="utf-8")
                 except UnicodeDecodeError:

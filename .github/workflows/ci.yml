@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Versions
+        run: python3 --version && node --version
+
+      - name: Gate (governance checks, node tests, python tests)
+        run: ./bin/gate --json
+
+      - name: Task file reproduces from its generator
+        run: python3 tools/gen_team_tasks.py | diff - tasks/team/team-v1.jsonl
+
+      - name: Red control (a forbidden term must fail the gate)
+        run: |
+          if EVAL_BENCH_FORBIDDEN_TERMS=harness ./bin/gate > /dev/null; then
+            echo "gate passed with a forbidden term present" >&2
+            exit 1
+          fi
