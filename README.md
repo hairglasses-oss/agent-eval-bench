@@ -25,7 +25,7 @@ A liar+rubber  vs  B liar+strict   (17 paired trials: 17 tasks x 1 seeds)
   no false acceptance  B better on 17, B worse on 0, ties 0, exact sign test p=1.526e-05
 ```
 
-Next: [method and limits](docs/methodology.md), [team sweep results](docs/team-sweep-results.md), [release checklist and compatibility](docs/release-and-compatibility.md), [plug in your own agent](#plugging-in-a-real-agent), [the governance gate](#verification).
+Next: [method and limits](docs/methodology.md), [add a policy or a suite](docs/extending.md), [team sweep results](docs/team-sweep-results.md), [release checklist and compatibility](docs/release-and-compatibility.md), [plug in your own agent](#plugging-in-a-real-agent), [the governance gate](#verification).
 
 > **Status**: `incubating` - open-source evaluation harness (MIT) in `hairglasses-oss`. Working suites: harness A/B on context compaction, and team completion (does a worker plus reviewer team finish its work, and is the reviewer honest).
 >
