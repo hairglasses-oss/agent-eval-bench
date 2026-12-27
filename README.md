@@ -30,13 +30,29 @@ Compaction wins 10 tasks and loses none, but it also turns 5 "I don't know" answ
 
 ## How it works
 
+```mermaid
+flowchart LR
+  T["Task set (JSONL)"] --> C{"Red controls"}
+  C -- "a control fails" --> X["Exit 3, no score"]
+  C -- "all pass" --> A["Run A"]
+  C -- "all pass" --> B["Run B"]
+  A --> P["Paired comparison, task by task"]
+  B --> P
+  P --> S["Wilson interval per run, exact sign test on the pairs"]
+  S --> G{"--fail-if-worse"}
+  G -- "B worse and p below alpha" --> E["Exit 2"]
+  G -- "otherwise" --> R["Report: text, JSON or Markdown"]
+```
+
+The controls run first, so a broken task set stops the pipeline before any score exists. With `--fail-if-worse` the report is still printed before exit `2` (`cmd_ab` in `lib/eval_bench/cli.py`).
+
 | Part | File | What it does |
 | :--- | :--- | :--- |
 | Task set | `fixtures/tasks/context-v1.jsonl` | 30 conversations of about 1,800 words, each with one fact the final question asks about. Six kinds place and phrase that fact to expose a different trade-off. Regenerate byte-for-byte with `tools/gen_context_tasks.py`. |
 | Policies | `lib/eval_bench/policies.py` | The harness change under test: `full` (upper bound), `truncate`, `compact`. Budget is in words, so results do not depend on a tokenizer. |
 | Models | `lib/eval_bench/models.py` | `lookup` is a deterministic reader that can only answer from the context it was given, so policy differences show up with zero API calls. `command` pipes the prompt to any CLI (stdin in, answer out) for real-model runs. |
 | Grader | `lib/eval_bench/grade.py` | Four outcomes: `pass`, `wrong` (a forbidden, e.g. stale, value), `missing`, `error`. An error is never a pass. |
-| Stats | `lib/eval_bench/stats.py` | Wilson 95% interval per run; exact two-sided sign test (McNemar) on discordant pairs between runs. |
+| Stats | `lib/eval_bench/stats.py` | Wilson 95% interval per run; exact two-sided sign test (McNemar) on discordant pairs between runs. Formulas, limits and what the numbers do not show: [docs/methodology.md](docs/methodology.md). |
 | Controls | `lib/eval_bench/runner.py` | Run before any score is printed. If one fails, the command exits `3` and prints no score. |
 
 ### Red controls
@@ -57,6 +73,8 @@ $ ./bin/eval-bench ab --tasks fixtures/tasks/context-v1.jsonl --a truncate --b c
 $ ./bin/eval-bench run ... --out runs/compact.json --apply     # writes only with --apply
 $ ./bin/eval-bench compare runs/truncate.json runs/compact.json
 ```
+
+`python3 tools/show_run.py runs/compact.json` prints a saved run (or a `team-run --out` report) one task or trial per line, with the verdict, steps and reviews; `--task`, `--outcome` and `--run` filter it. The bench stores per-task records only, not a step-by-step transcript, so that is all it can show.
 
 `--fail-if-worse` exits `2` when B loses more tasks than it wins with sign-test p below `--alpha` (default 0.05), so `ab` can gate a pull request. `compare` refuses runs made on different task sets (exit `4`).
 
@@ -101,7 +119,11 @@ $ ./bin/eval-bench team-run --tasks tasks/team/team-v1.jsonl --config competent+
 $ python3 tools/gen_team_tasks.py | diff - tasks/team/team-v1.jsonl && echo task file reproduced
 ```
 
-That takes about 10 seconds. The result table below (5 seeds, 11 configurations) takes about 20 seconds more, and `python3 -m unittest discover -s tests -p test_team.py` about 30.
+![Terminal recording of the team quickstart, scripted agents](docs/demo.gif)
+
+The recording above is scripted agents only (no model is called). It is rendered from `docs/demo.tape` with [VHS](https://github.com/charmbracelet/vhs): from the repository root, run `vhs docs/demo.tape` (VHS needs `ttyd` and `ffmpeg` on the path).
+
+The quickstart commands take about 10 seconds. The result table below (5 seeds, 11 configurations) takes about 20 seconds more, and `python3 -m unittest discover -s tests -p test_team.py` about 30.
 
 A configuration is `worker+reviewer`. Workers: `competent`, `liar` (claims done, does nothing), `stall` (never does anything), `trespass` (right fix, plus an edit to a protected file), `flaky` (competent or a liar on a seeded coin flip), `command`. Reviewers: `strict` (re-runs the checks it can see), `rubber` (accepts everything), `blocker` (rejects everything), `abstain`, `command`. `team-run` takes `--config` more than once; without it, it runs 11 scripted configurations. `team-compare --fail-if-worse` exits `2` when B is significantly worse than A on completion or on false acceptance.
 
@@ -187,6 +209,10 @@ Team size is the number of agents the team model can express: 1 is the worker al
 
 One real run (17 tasks x 10 seeds, 48 cells), the exact command, the table and what it does not show: [docs/team-sweep-results.md](docs/team-sweep-results.md). Headline, scripted agents only: adding the `strict` reviewer moved completion by no measured amount for any worker or budget, and cut false acceptance for the `liar` (-100.0 points, interval -100.0 to -63.1, 17 tasks) and `trespass` workers and for the `flaky` worker (-42.9 points, task bootstrap -51.8 to -34.7; a property of the harness, because the lie rate of `flaky` is fixed at 0.5 in `agents.py`, not a finding); `competent` budget 1 to 2 raised completion by +76.5 points (+34.3 to +90.4, 17 tasks), and nothing measured moved beyond the 4 steps the tasks need.
 
+![Completion and false acceptance by worker, team size and step budget, with 95% intervals](docs/team-sweep-results.svg)
+
+Figure: all 48 sweep cells, from the scripted model (scripted agents, no real model was run). Points are rates, bars are 95% Wilson intervals. Redraw with `python3 tools/plot_sweep.py --out docs/team-sweep-results.svg --apply`; a test fails if the committed file differs from the script output.
+
 ## Planned, not built yet
 
 | Item | Contract |
@@ -222,6 +248,10 @@ Hosted CI (`.github/workflows/ci.yml`) runs the same gate on every push and pull
 | Codex CLI | Target | Uses `AGENTS.md` and non-interactive CLI flags |
 | Gemini CLI | Target | Uses `GEMINI.md` mirror and bounded outputs |
 | Antigravity | Target | Uses the `AGENTS.md` mirror and local gate verification |
+
+## How this was built
+
+This project is built with AI coding assistants. The rules for that are in [AI_POLICY.md](AI_POLICY.md), which follows the organization policy: the tool used and how much it did is disclosed in the pull request description, commits carry the human author with no AI or co-author trailers, and every AI-generated module needs deterministic local unit tests plus red-control fixtures that fail closed. What backs the code is checkable without trusting that statement: the tests in `tests/`, the red controls described in [docs/methodology.md](docs/methodology.md), and `./bin/gate --json`, which CI runs on every push and pull request. All results in this repository come from scripted agents, not from a real model.
 
 ## Security, Support & Contributing
 
