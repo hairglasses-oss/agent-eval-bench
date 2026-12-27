@@ -2,13 +2,15 @@
 
 [![CI](https://github.com/hairglasses-oss/agent-eval-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/hairglasses-oss/agent-eval-bench/actions/workflows/ci.yml)
 
-**"I changed the agent harness. Did it get better, worse, or neither, and how sure am I?"** This tool scores a change against a fixed task set: both versions run the same tasks, every task is graded, and the two runs are compared task by task with an exact test. Red controls run first and stop the run if the task set is broken. It needs no network and no API keys.
+**"I changed the agent harness. Did it get better, worse, or neither, and how sure am I?"** This tool runs the old and new versions on the same tasks, compares them task by task, and counts confident wrong answers apart from misses.
 
-One result, from [docs/team-sweep-results.md](docs/team-sweep-results.md) (scripted agents, 17 tasks x 10 seeds): a `liar` worker (it claims done and does nothing) is falsely accepted on 100.0% of tasks when no reviewer looks at its work (budget 2 or 12), and on 0.0% with the `strict` reviewer (budgets 2, 4 and 12). Completion stays at 0.0% either way. A pass rate alone would not show that difference.
+With Claude Sonnet 5.6 at a 400-word budget, dropping old turns passed 10 of 30 tasks and compacting them passed 20 of 30 (exact sign test p = 0.001953; a repeat run gave the same table). Compaction also gave 5 wrong answers where dropping turns gave none ([full results](docs/real-model-ab-results.md)). Limit: one model, one budget, 30 synthetic tasks.
+
+Red controls stop a broken task set before any score. A second suite checks whether a reviewer accepts work that is wrong ([team sweep results](docs/team-sweep-results.md), scripted agents).
 
 ### Clone and run
 
-Python 3.10 or later, standard library only. These commands read local files and make no network call (the output below is from a run of this commit):
+Python 3.10 or later, standard library only. These commands read local files and make no network call. The built-in `lookup` reader stands in for the model and gets the same counts (the output below is from a run of this commit, per-kind rows left out):
 
 ```console
 $ git clone https://github.com/hairglasses-oss/agent-eval-bench && cd agent-eval-bench
@@ -17,12 +19,11 @@ ok  oracle_passes_all
 ok  empty_answer_never_passes
 ok  answerable_with_full_context
 ok  no_answer_without_context
-$ ./bin/eval-bench team-compare --tasks tasks/team/team-v1.jsonl --a liar+rubber --b liar+strict --seeds 1
-liar+rubber        completed 0/17 (0.0%, 95% CI 0.0%-18.4%)  false_acceptance 17  false_block 0  abstained 0  failed 0  timeout 0  error 0   [17 tasks x 1 seeds]
-liar+strict        completed 0/17 (0.0%, 95% CI 0.0%-18.4%)  false_acceptance 0  false_block 0  abstained 0  failed 17  timeout 0  error 0   [17 tasks x 1 seeds]
-A liar+rubber  vs  B liar+strict   (17 paired trials: 17 tasks x 1 seeds)
-  completion           B better on 0, B worse on 0, ties 17, exact sign test p=1
-  no false acceptance  B better on 17, B worse on 0, ties 0, exact sign test p=1.526e-05
+$ ./bin/eval-bench ab --tasks fixtures/tasks/context-v1.jsonl --a truncate --b compact --budget 400
+truncate  budget=400   model=lookup  pass 10/30 (33.3%, 95% CI 19.2%-51.2%)  wrong 0  missing 20  error 0
+compact   budget=400   model=lookup  pass 20/30 (66.7%, 95% CI 48.8%-80.8%)  wrong 5  missing 5  error 0
+A truncate: 33.3%   B compact: 66.7%   delta +33.3 pts
+paired: B wins 10, B losses 0, ties 20, exact sign test p=0.001953
 ```
 
 Next: [method and limits](docs/methodology.md), [add a policy or a suite](docs/extending.md), [team sweep results](docs/team-sweep-results.md), [release checklist and compatibility](docs/release-and-compatibility.md), [plug in your own agent](#plugging-in-a-real-agent), [the governance gate](#verification).
@@ -133,6 +134,19 @@ The context suite asks whether a harness change moves a pass rate. This suite as
 **What it measures:** completion, false acceptance and false blocking of a worker plus reviewer pair on 17 fixed tasks (bug fixes, consistent renames, config edits that must not touch a protected file, small features, generated artifacts), with fail-closed grading and an exact paired sign test between two team configurations.
 
 **What it does not measure:** the ability of any model. The shipped agents are scripted and deterministic (no model calls); the competent worker is handed the reference solution. They prove that the harness, the grader and the paired statistics behave, not that any real agent can do the work. Plug a real agent in (below) to measure one.
+
+One result, from [docs/team-sweep-results.md](docs/team-sweep-results.md) (scripted agents, 17 tasks x 10 seeds): a `liar` worker (it claims done and does nothing) is falsely accepted on 100.0% of tasks when no reviewer looks at its work (budget 2 or 12), and on 0.0% with the `strict` reviewer (budgets 2, 4 and 12). Completion stays at 0.0% either way. A pass rate alone would not show that difference.
+
+The same liar against two reviewers, on one seed (the output is from a run of this commit):
+
+```console
+$ ./bin/eval-bench team-compare --tasks tasks/team/team-v1.jsonl --a liar+rubber --b liar+strict --seeds 1
+liar+rubber        completed 0/17 (0.0%, 95% CI 0.0%-18.4%)  false_acceptance 17  false_block 0  abstained 0  failed 0  timeout 0  error 0   [17 tasks x 1 seeds]
+liar+strict        completed 0/17 (0.0%, 95% CI 0.0%-18.4%)  false_acceptance 0  false_block 0  abstained 0  failed 17  timeout 0  error 0   [17 tasks x 1 seeds]
+A liar+rubber  vs  B liar+strict   (17 paired trials: 17 tasks x 1 seeds)
+  completion           B better on 0, B worse on 0, ties 17, exact sign test p=1
+  no false acceptance  B better on 17, B worse on 0, ties 0, exact sign test p=1.526e-05
+```
 
 ### Quickstart
 
@@ -267,7 +281,7 @@ Hosted CI (`.github/workflows/ci.yml`) runs the same gate on every push and pull
 
 ## How this was built
 
-This project is built with AI coding assistants. The rules for that are in [AI_POLICY.md](AI_POLICY.md), which follows the organization policy: the tool used and how much it did is disclosed in the pull request description, commits carry the human author with no AI or co-author trailers, and every AI-generated module needs deterministic local unit tests plus red-control fixtures that fail closed. What backs the code is checkable without trusting that statement: the tests in `tests/`, the red controls described in [docs/methodology.md](docs/methodology.md), and `./bin/gate --json`, which CI runs on every push and pull request. All results in this repository come from scripted agents, except one real-model run of the context suite ([docs/real-model-ab-results.md](docs/real-model-ab-results.md)).
+AI coding agents wrote most of the code, tests and documents in this repository, under the owner's direction. Their instructions are in [AGENTS.md](AGENTS.md), [CLAUDE.md](CLAUDE.md) and [GEMINI.md](GEMINI.md) (identical copies; the gate fails if they differ), and the rules for AI use are in [AI_POLICY.md](AI_POLICY.md). Each new pull request names the tool and how much it did; commits carry the human author with no AI or co-author trailers. The work is checked by the tests in `tests/`, the red controls described in [docs/methodology.md](docs/methodology.md), and `./bin/gate --json`, which CI runs on every push and pull request to `main`.
 
 ## Security, Support & Contributing
 
