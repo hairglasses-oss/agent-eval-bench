@@ -14,11 +14,12 @@ First public version. No tag has been created for it yet.
 - `tools/gen_context_tasks.py` and `tools/gen_team_tasks.py` (task files reproduce byte for byte), `tools/show_run.py` (print a saved run) and `tools/plot_sweep.py` (redraw `docs/team-sweep-results.svg`).
 - `docs/methodology.md` (formulas, limits), a terminal recording (`docs/demo.gif`, `docs/demo.tape`) and a pipeline diagram in the README.
 - `bin/gate`: governance checks, Node tests and Python tests. A GitHub Actions workflow runs it on every push and pull request, checks that the task file reproduces from its generator, and runs one red control (the gate must fail when a forbidden term is present).
+- `pyproject.toml` with a console script `eval-bench` (the same `eval_bench.cli:main` that `bin/eval-bench` calls) and no dependencies. Nothing is published to PyPI.
 - `examples/my_worker.py` (smallest custom worker) and `examples/real_agent_worker.py` (adapter skeleton with a stub that calls no model). The command runs in a temporary directory, so a relative script path in the command, such as `python3 examples/my_worker.py`, is resolved against the directory the bench was started in.
 
 ### Not included
 
 - No result from a real model. All results come from scripted agents.
-- No package on PyPI and no tag.
+- No package on PyPI and no tag. `pip install .` from a clone installs the `eval-bench` command; the package is not published.
 
 [0.1.0]: https://github.com/hairglasses-oss/agent-eval-bench/tree/main
