@@ -1,0 +1,109 @@
+{
+  "schema": "agent-eval-bench/compare@1",
+  "taskSet": "context-v1.jsonl",
+  "a": {
+    "policy": "truncate",
+    "model": "command:claude -p --model claude-sonnet-5-6 --tools '' --setting-sources '' --strict-mcp-config --disable-slash-commands --no-session-persistence",
+    "budget": 400,
+    "n": 30,
+    "counts": {
+      "pass": 10,
+      "wrong": 0,
+      "missing": 20,
+      "error": 0
+    },
+    "passRate": 0.3333,
+    "passRate95": [
+      0.1923,
+      0.5122
+    ],
+    "byKind": {
+      "marked_early": {
+        "n": 5,
+        "pass": 0
+      },
+      "prose_early": {
+        "n": 5,
+        "pass": 0
+      },
+      "recent": {
+        "n": 5,
+        "pass": 5
+      },
+      "revised_marked": {
+        "n": 5,
+        "pass": 0
+      },
+      "revised_prose": {
+        "n": 5,
+        "pass": 0
+      },
+      "revised_recent": {
+        "n": 5,
+        "pass": 5
+      }
+    }
+  },
+  "b": {
+    "policy": "compact",
+    "model": "command:claude -p --model claude-sonnet-5-6 --tools '' --setting-sources '' --strict-mcp-config --disable-slash-commands --no-session-persistence",
+    "budget": 400,
+    "n": 30,
+    "counts": {
+      "pass": 20,
+      "wrong": 5,
+      "missing": 5,
+      "error": 0
+    },
+    "passRate": 0.6667,
+    "passRate95": [
+      0.4878,
+      0.8077
+    ],
+    "byKind": {
+      "marked_early": {
+        "n": 5,
+        "pass": 5
+      },
+      "prose_early": {
+        "n": 5,
+        "pass": 0
+      },
+      "recent": {
+        "n": 5,
+        "pass": 5
+      },
+      "revised_marked": {
+        "n": 5,
+        "pass": 5
+      },
+      "revised_prose": {
+        "n": 5,
+        "pass": 0
+      },
+      "revised_recent": {
+        "n": 5,
+        "pass": 5
+      }
+    }
+  },
+  "delta": 0.3334,
+  "wins": 10,
+  "losses": 0,
+  "ties": 20,
+  "winIds": [
+    "marked_early-01",
+    "marked_early-02",
+    "marked_early-03",
+    "marked_early-04",
+    "marked_early-05",
+    "revised_marked-01",
+    "revised_marked-02",
+    "revised_marked-03",
+    "revised_marked-04",
+    "revised_marked-05"
+  ],
+  "lossIds": [],
+  "signTestP": 0.001953,
+  "errors": 0
+}

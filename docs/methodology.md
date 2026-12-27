@@ -2,7 +2,7 @@
 
 This page says what agent-eval-bench measures, which statistics it uses, how each one is computed, and where the numbers stop meaning anything. Every formula below is quoted from the code, with file and function.
 
-Every result in this repository today comes from a scripted model or scripted agents (`lib/eval_bench/models.py` `lookup`, `lib/eval_bench/team/agents.py`). No real model has been run. Any number on this page or in the README comes from the scripted model and tells you about the harness, not about a model.
+Every result in this repository comes from a scripted model or scripted agents (`lib/eval_bench/models.py` `lookup`, `lib/eval_bench/team/agents.py`), with one exception: [real-model-ab-results.md](real-model-ab-results.md) is one real-model run of the context suite (60 calls, repeated once). Any other number on this page or in the README comes from the scripted model and tells you about the harness, not about a model. No real model has been run on the team suite.
 
 ## What is measured
 
@@ -66,7 +66,7 @@ A red control is a check whose job is to fail on a broken input. A control that 
 
 ## What these numbers do not show
 
-- They do not show the ability of any model. Every result today is from a scripted model or scripted agents, run with no model call. The competent worker is given the reference solution.
+- They do not show the ability of any model. Every result except [real-model-ab-results.md](real-model-ab-results.md) is from a scripted model or scripted agents, run with no model call, and that one run is 30 tasks on one model. The competent worker is given the reference solution.
 - They do not show that an effect holds on other tasks. The statistics describe 30 and 17 fixed tasks. The intervals say how much a pass rate could move from sampling noise over these tasks only.
 - They do not show a curve or an optimum for team size and budget. The sweep has two sizes and six budgets.
 - They do not show a corrected error rate. With no multiple-comparison correction, the stated 0.05 applies to one test at a time.
