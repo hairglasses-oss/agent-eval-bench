@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 GENERIC_HOME_USERS = {"user", "runner", "example", "dev", "alice", "bob"}
 EXTRA_TERMS = [t.strip().lower() for t in os.environ.get("EVAL_BENCH_FORBIDDEN_TERMS", "").split(",") if t.strip()]
+ALLOWED_GITHUB_FILES = {".github/workflows/ci.yml"}
 HOME_PATH = re.compile("/" + r"(?:home|Users)/([A-Za-z0-9._-]+)/")
 
 
@@ -32,6 +33,7 @@ def is_forbidden_line(line: str) -> str | None:
 
 def main() -> int:
     as_json = "--json" in sys.argv[1:]
+    skip_tests = "--skip-tests" in sys.argv[1:]
     findings = []
 
     manifest_path = ROOT / "REPO_MANIFEST.json"
@@ -65,13 +67,19 @@ def main() -> int:
     for dirpath, dirnames, filenames in os.walk(ROOT, followlinks=False):
         dirnames[:] = [d for d in dirnames if d not in (".git", "node_modules")]
         if ".github" in dirnames:
-            findings.append("unexpected_github_dir")
+            if Path(dirpath) != ROOT:
+                findings.append("unexpected_github_dir")
+            else:
+                for gp in sorted((ROOT / ".github").rglob("*")):
+                    rel = gp.relative_to(ROOT).as_posix()
+                    if gp.is_symlink() or (not gp.is_dir() and rel not in ALLOWED_GITHUB_FILES):
+                        findings.append(f"unexpected_github_file:{rel}")
         for fn in filenames:
             fp = Path(dirpath) / fn
             if fp.is_symlink():
                 findings.append(f"symlink_forbidden:{fp.name}")
                 continue
-            if fp.name in ("bin/gate", "gate") or fp.suffix in (".md", ".json", ".txt", ".mjs", ".py", ".sh"):
+            if fp.name in ("bin/gate", "gate") or fp.suffix in (".md", ".json", ".txt", ".mjs", ".py", ".sh", ".yml"):
                 try:
                     txt = fp.read_text(encoding="utf-8")
                 except UnicodeDecodeError:
@@ -83,7 +91,7 @@ def main() -> int:
 
     node_test_res = {"ran": False, "exitCode": 0}
     test_file = ROOT / "tests" / "governance.test.mjs"
-    if test_file.is_file() and shutil.which("node"):
+    if not skip_tests and test_file.is_file() and shutil.which("node"):
         proc = subprocess.run(
             ["node", "--test", str(test_file)],
             cwd=str(ROOT),
@@ -96,7 +104,7 @@ def main() -> int:
             findings.append(f"node_tests_failed:{proc.returncode}:{proc.stderr[-300:]}")
 
     py_test_res = {"ran": False, "exitCode": 0}
-    if (ROOT / "tests" / "test_eval_bench.py").is_file():
+    if not skip_tests and (ROOT / "tests" / "test_eval_bench.py").is_file():
         proc = subprocess.run(
             [sys.executable, "-I", "-m", "unittest", "discover", "-s", str(ROOT / "tests")],
             cwd=str(ROOT),

@@ -1,5 +1,7 @@
 # agent-eval-bench
 
+[![CI](https://github.com/hairglasses-oss/agent-eval-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/hairglasses-oss/agent-eval-bench/actions/workflows/ci.yml)
+
 > **Status**: `incubating` - open-source evaluation harness (MIT) in `hairglasses-oss`. Working suites: harness A/B on context compaction, and team completion (does a worker plus reviewer team finish its work, and is the reviewer honest).
 >
 > **Scope**: Score an agent-harness change against a fixed task set, with exact paired statistics and red controls that fail closed. Stdlib-only Python 3.10+, no network, no API keys.
@@ -198,9 +200,12 @@ One real run (17 tasks x 10 seeds, 48 cells), the exact command, the table and w
 ```console
 $ ./bin/gate --json                                 # governance checks, node tests, python tests
 $ python3 -m unittest discover -s tests             # python tests only
+$ ./bin/gate --skip-tests                           # governance checks only, a few seconds
 ```
 
 The gate's governance tests are a Node script and need Node 20.11 or later; everything else is the Python standard library.
+
+Hosted CI (`.github/workflows/ci.yml`) runs the same gate on every push and pull request, checks that the task file reproduces from its generator, and runs one red control: the gate must fail when a forbidden term is present.
 
 ## Release Checklist
 
