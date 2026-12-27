@@ -7,6 +7,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 ### Added
 
 - `docs/real-model-ab-results.md` and `docs/real-model-ab-results.json`: truncate vs compact on the context suite with a real model (Claude Sonnet 5.6 through the `command` model, 30 tasks x 2 policies, run twice). Same counts as the `lookup` reader in every cell.
+- CI job on Python 3.10, the declared minimum.
+- README: a related-work note (agent-sdk-harness, Inspect, Harbor).
 
 ## [0.1.0] - 2026-12-26
 

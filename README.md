@@ -29,7 +29,7 @@ Next: [method and limits](docs/methodology.md), [add a policy or a suite](docs/e
 
 > **Status**: `incubating` - open-source evaluation harness (MIT) in `hairglasses-oss`. Working suites: harness A/B on context compaction, and team completion (does a worker plus reviewer team finish its work, and is the reviewer honest).
 >
-> **Scope**: Score an agent-harness change against a fixed task set, with exact paired statistics and red controls that fail closed. Stdlib-only Python 3.10+, no network, no API keys. All results in this repository come from scripted agents, not from a real model.
+> **Scope**: Score an agent-harness change against a fixed task set, with exact paired statistics and red controls that fail closed. Stdlib-only Python 3.10+, no network, no API keys. All results in this repository come from scripted agents, except one real-model run of the context suite ([docs/real-model-ab-results.md](docs/real-model-ab-results.md)).
 
 ## The first suite: context compaction
 
@@ -240,6 +240,11 @@ One real run (17 tasks x 10 seeds, 48 cells), the exact command, the table and w
 
 Figure: all 48 sweep cells, from the scripted model (scripted agents, no real model was run). Points are rates, bars are 95% Wilson intervals. Redraw with `python3 tools/plot_sweep.py --out docs/team-sweep-results.svg --apply`; a test fails if the committed file differs from the script output.
 
+## Related work
+
+- [agent-sdk-harness](https://github.com/hairglasses-oss/agent-sdk-harness) is the harness side: a small multi-role agent harness with a fail-closed tool gate. This bench scores a change to a harness like that one.
+- [Inspect](https://inspect.aisi.org.uk/) and [Harbor](https://github.com/harbor-framework/harbor) are general evaluation frameworks: they run tasks against models and agents at scale, with sandboxes, scorers and logs. This bench is narrower. It answers one question, did a harness change help, with paired runs on a fixed task set, an exact sign test, and red controls that must fail. It has no sandbox, no model registry and no log viewer; use a framework for those and bring the paired design with you.
+
 ## Planned, not built yet
 
 | Item | Contract |
@@ -262,7 +267,7 @@ Hosted CI (`.github/workflows/ci.yml`) runs the same gate on every push and pull
 
 ## How this was built
 
-This project is built with AI coding assistants. The rules for that are in [AI_POLICY.md](AI_POLICY.md), which follows the organization policy: the tool used and how much it did is disclosed in the pull request description, commits carry the human author with no AI or co-author trailers, and every AI-generated module needs deterministic local unit tests plus red-control fixtures that fail closed. What backs the code is checkable without trusting that statement: the tests in `tests/`, the red controls described in [docs/methodology.md](docs/methodology.md), and `./bin/gate --json`, which CI runs on every push and pull request. All results in this repository come from scripted agents, not from a real model.
+This project is built with AI coding assistants. The rules for that are in [AI_POLICY.md](AI_POLICY.md), which follows the organization policy: the tool used and how much it did is disclosed in the pull request description, commits carry the human author with no AI or co-author trailers, and every AI-generated module needs deterministic local unit tests plus red-control fixtures that fail closed. What backs the code is checkable without trusting that statement: the tests in `tests/`, the red controls described in [docs/methodology.md](docs/methodology.md), and `./bin/gate --json`, which CI runs on every push and pull request. All results in this repository come from scripted agents, except one real-model run of the context suite ([docs/real-model-ab-results.md](docs/real-model-ab-results.md)).
 
 ## Security, Support & Contributing
 
