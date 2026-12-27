@@ -30,6 +30,22 @@ Compaction wins 10 tasks and loses none, but it also turns 5 "I don't know" answ
 
 ## How it works
 
+```mermaid
+flowchart LR
+  T["Task set (JSONL)"] --> C{"Red controls"}
+  C -- "a control fails" --> X["Exit 3, no score"]
+  C -- "all pass" --> A["Run A"]
+  C -- "all pass" --> B["Run B"]
+  A --> P["Paired comparison, task by task"]
+  B --> P
+  P --> S["Wilson interval per run, exact sign test on the pairs"]
+  S --> G{"--fail-if-worse"}
+  G -- "B worse and p below alpha" --> E["Exit 2"]
+  G -- "otherwise" --> R["Report: text, JSON or Markdown"]
+```
+
+The controls run first, so a broken task set stops the pipeline before any score exists. With `--fail-if-worse` the report is still printed before exit `2` (`cmd_ab` in `lib/eval_bench/cli.py`).
+
 | Part | File | What it does |
 | :--- | :--- | :--- |
 | Task set | `fixtures/tasks/context-v1.jsonl` | 30 conversations of about 1,800 words, each with one fact the final question asks about. Six kinds place and phrase that fact to expose a different trade-off. Regenerate byte-for-byte with `tools/gen_context_tasks.py`. |
