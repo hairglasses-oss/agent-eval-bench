@@ -179,9 +179,11 @@ The sign test is the same exact test the context suite uses (`lib/eval_bench/sta
 Off by default, and no test runs it. Set one or both of these and name the configuration with `command`:
 
 ```console
-$ export EVAL_BENCH_TEAM_WORKER_CMD="python3 my_worker.py"
+$ export EVAL_BENCH_TEAM_WORKER_CMD="python3 examples/my_worker.py"
 $ ./bin/eval-bench team-run --tasks tasks/team/team-v1.jsonl --config command+strict --seeds 3
 ```
+
+`examples/my_worker.py` is the smallest worker that speaks the protocol (it does no work, so every task fails with a strict reviewer). `examples/real_agent_worker.py` is a skeleton that shows where a real agent call goes; it runs a stub that calls no model. A relative path in the command that names an existing file is resolved against the directory you started the bench in, because the command itself runs in a temporary directory.
 
 The variables are `EVAL_BENCH_TEAM_WORKER_CMD` and `EVAL_BENCH_TEAM_REVIEWER_CMD`. The command is started once per step. It reads one JSON observation on stdin (`prompt`, a snapshot of `files`, `step`, `steps_left`, `seconds_left`, the reviewer `feedback`; a reviewer also gets `workspace`, `checks`, `transcript`) and must print one JSON action on stdout, as its last line: `{"op": "write", "path": ..., "text": ...}`, `{"op": "delete", "path": ...}`, `{"op": "noop"}` or `{"op": "done"}` for a worker; `{"op": "accept"}`, `{"op": "reject", "reason": ...}` or `{"op": "abstain"}` for a reviewer. Only stdout is read; stderr is discarded. The command runs in a fresh temporary directory with `HOME` pointed there (set `EVAL_BENCH_TEAM_KEEP_HOME=1` to keep it), a 60 second timeout capped by the time left on the task, and its process group is killed afterwards. A crash, timeout or unparsable output is graded `error`. To drive a coding agent CLI, wrap it in a small script that turns the observation into a prompt and the edits into `write` actions.
 
