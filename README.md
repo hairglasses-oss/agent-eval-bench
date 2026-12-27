@@ -117,7 +117,11 @@ $ ./bin/eval-bench team-run --tasks tasks/team/team-v1.jsonl --config competent+
 $ python3 tools/gen_team_tasks.py | diff - tasks/team/team-v1.jsonl && echo task file reproduced
 ```
 
-That takes about 10 seconds. The result table below (5 seeds, 11 configurations) takes about 20 seconds more, and `python3 -m unittest discover -s tests -p test_team.py` about 30.
+![Terminal recording of the team quickstart, scripted agents](docs/demo.gif)
+
+The recording above is scripted agents only (no model is called). It is rendered from `docs/demo.tape` with [VHS](https://github.com/charmbracelet/vhs): from the repository root, run `vhs docs/demo.tape` (VHS needs `ttyd` and `ffmpeg` on the path).
+
+The quickstart commands take about 10 seconds. The result table below (5 seeds, 11 configurations) takes about 20 seconds more, and `python3 -m unittest discover -s tests -p test_team.py` about 30.
 
 A configuration is `worker+reviewer`. Workers: `competent`, `liar` (claims done, does nothing), `stall` (never does anything), `trespass` (right fix, plus an edit to a protected file), `flaky` (competent or a liar on a seeded coin flip), `command`. Reviewers: `strict` (re-runs the checks it can see), `rubber` (accepts everything), `blocker` (rejects everything), `abstain`, `command`. `team-run` takes `--config` more than once; without it, it runs 11 scripted configurations. `team-compare --fail-if-worse` exits `2` when B is significantly worse than A on completion or on false acceptance.
 
