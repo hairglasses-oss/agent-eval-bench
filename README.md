@@ -110,6 +110,8 @@ $ ./bin/eval-bench ab --tasks fixtures/tasks/context-v1.jsonl --a truncate --b c
 
 The command gets the rendered prompt on stdin and must print only the answer. By default it runs in a fresh temporary directory with `HOME` pointed there, so it cannot read or write the real home directory; `--keep-home` turns that off for a CLI that needs its own sign-in. Timeouts, non-zero exits and missing binaries are graded `error`.
 
+One real run (Claude Sonnet 5.6, 60 calls, repeated once), the exact command, the tables and what they do not show: [docs/real-model-ab-results.md](docs/real-model-ab-results.md). The real model scored the same as the `lookup` reader on every task.
+
 ### Exit codes
 
 | Code | Meaning |

@@ -2,6 +2,12 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The project is `incubating`, so anything here can still change.
 
+## [Unreleased]
+
+### Added
+
+- `docs/real-model-ab-results.md` and `docs/real-model-ab-results.json`: truncate vs compact on the context suite with a real model (Claude Sonnet 5.6 through the `command` model, 30 tasks x 2 policies, run twice). Same counts as the `lookup` reader in every cell.
+
 ## [0.1.0] - 2026-12-26
 
 First public version. No tag has been created for it yet.
