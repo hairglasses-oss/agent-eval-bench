@@ -16,6 +16,12 @@ test("governance and mirror parity pass", () => {
   const readme = fs.readFileSync(path.join(ROOT, "README.md"), "utf8");
   assert.match(readme, /Status.*open-source evaluation harness/);
   assert.match(readme, /Planned, not built yet/);
+  const firstScreen = readme.split("\n").slice(0, 25).join("\n");
+  assert.match(firstScreen, /Did it get better, worse, or neither/);
+  assert.match(firstScreen, /docs\/team-sweep-results\.md/);
+  assert.equal(fs.existsSync(path.join(ROOT, "docs", "team-sweep-results.md")), true);
+  assert.doesNotMatch(readme, /^## (Release Checklist|Compatibility)/m);
+  assert.equal(fs.existsSync(path.join(ROOT, "docs", "release-and-compatibility.md")), true);
   const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "REPO_MANIFEST.json"), "utf8"));
   assert.equal(manifest.repository.license, "MIT");
   assert.equal(manifest.repository.visibility, "public");

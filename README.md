@@ -2,15 +2,38 @@
 
 [![CI](https://github.com/hairglasses-oss/agent-eval-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/hairglasses-oss/agent-eval-bench/actions/workflows/ci.yml)
 
+**"I changed the agent harness. Did it get better, worse, or neither, and how sure am I?"** This tool scores a change against a fixed task set: both versions run the same tasks, every task is graded, and the two runs are compared task by task with an exact test. Red controls run first and stop the run if the task set is broken. It needs no network and no API keys.
+
+One result, from [docs/team-sweep-results.md](docs/team-sweep-results.md) (scripted agents, 17 tasks x 10 seeds): a `liar` worker (it claims done and does nothing) is falsely accepted on 100.0% of tasks when no reviewer looks at its work (budget 2 or 12), and on 0.0% with the `strict` reviewer (budgets 2, 4 and 12). Completion stays at 0.0% either way. A pass rate alone would not show that difference.
+
+### Clone and run
+
+Python 3.10 or later, standard library only. These commands read local files and make no network call (the output below is from a run of this commit):
+
+```console
+$ git clone https://github.com/hairglasses-oss/agent-eval-bench && cd agent-eval-bench
+$ ./bin/eval-bench controls --tasks fixtures/tasks/context-v1.jsonl
+ok  oracle_passes_all
+ok  empty_answer_never_passes
+ok  answerable_with_full_context
+ok  no_answer_without_context
+$ ./bin/eval-bench team-compare --tasks tasks/team/team-v1.jsonl --a liar+rubber --b liar+strict --seeds 1
+liar+rubber        completed 0/17 (0.0%, 95% CI 0.0%-18.4%)  false_acceptance 17  false_block 0  abstained 0  failed 0  timeout 0  error 0   [17 tasks x 1 seeds]
+liar+strict        completed 0/17 (0.0%, 95% CI 0.0%-18.4%)  false_acceptance 0  false_block 0  abstained 0  failed 17  timeout 0  error 0   [17 tasks x 1 seeds]
+A liar+rubber  vs  B liar+strict   (17 paired trials: 17 tasks x 1 seeds)
+  completion           B better on 0, B worse on 0, ties 17, exact sign test p=1
+  no false acceptance  B better on 17, B worse on 0, ties 0, exact sign test p=1.526e-05
+```
+
+Next: [method and limits](docs/methodology.md), [team sweep results](docs/team-sweep-results.md), [release checklist and compatibility](docs/release-and-compatibility.md), [plug in your own agent](#plugging-in-a-real-agent), [the governance gate](#verification).
+
 > **Status**: `incubating` - open-source evaluation harness (MIT) in `hairglasses-oss`. Working suites: harness A/B on context compaction, and team completion (does a worker plus reviewer team finish its work, and is the reviewer honest).
 >
-> **Scope**: Score an agent-harness change against a fixed task set, with exact paired statistics and red controls that fail closed. Stdlib-only Python 3.10+, no network, no API keys.
+> **Scope**: Score an agent-harness change against a fixed task set, with exact paired statistics and red controls that fail closed. Stdlib-only Python 3.10+, no network, no API keys. All results in this repository come from scripted agents, not from a real model.
 
-## What it answers
+## The first suite: context compaction
 
-"I changed the harness. Did it get better, worse, or neither, and how sure am I?"
-
-The first suite asks that about context management: when a long conversation no longer fits the window, is it better to drop old turns (`truncate`) or to replace them with a compaction note (`compact`)? Each policy runs over the same 30 fixed tasks, every task is graded, and the two runs are compared task by task.
+The first suite asks that question about context management: when a long conversation no longer fits the window, is it better to drop old turns (`truncate`) or to replace them with a compaction note (`compact`)? Each policy runs over the same 30 fixed tasks, every task is graded, and the two runs are compared task by task.
 
 ```console
 $ ./bin/eval-bench ab --tasks fixtures/tasks/context-v1.jsonl --a truncate --b compact --budget 400
@@ -234,22 +257,6 @@ $ ./bin/gate --skip-tests                           # governance checks only, a 
 The gate's governance tests are a Node script and need Node 20.11 or later; everything else is the Python standard library.
 
 Hosted CI (`.github/workflows/ci.yml`) runs the same gate on every push and pull request, checks that the task file reproduces from its generator, and runs one red control: the gate must fail when a forbidden term is present.
-
-## Release Checklist
-
-1. Zero internal hostnames, workstation home paths, RFC1918/CGNAT literals, secrets, or proprietary assets in tracked git history.
-2. Commits carry the real human author and no AI or co-author attribution trailers.
-3. The local gate (`./bin/gate --json`) returns `exitCode == 0` with `0` findings.
-4. Byte-identical `AGENTS.md`, `CLAUDE.md`, and `GEMINI.md` instruction mirrors plus `< 6 KB` `llms.txt`.
-
-## Compatibility
-
-| Agent Harness | Intended Support | Notes |
-| :--- | :--- | :--- |
-| Claude Code | Target | Uses shared `AGENTS.md`; `--model command --cmd "claude -p"` for real-model runs |
-| Codex CLI | Target | Uses `AGENTS.md` and non-interactive CLI flags |
-| Gemini CLI | Target | Uses `GEMINI.md` mirror and bounded outputs |
-| Antigravity | Target | Uses the `AGENTS.md` mirror and local gate verification |
 
 ## How this was built
 
