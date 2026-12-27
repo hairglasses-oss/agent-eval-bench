@@ -14,6 +14,10 @@ $ ./bin/eval-bench team-sweep --tasks tasks/team/team-v1.jsonl --seeds 10 \
 - No model call, no network, no new dependency. All agents are the scripted ones in `lib/eval_bench/team/agents.py`.
 - Full tables, one row per cell and one row per step up: `docs/team-sweep-tables.md`. Machine-readable, one object per cell plus the step-up rows: `docs/team-sweep-results.json` (schema `agent-eval-bench/team-sweep@1`). Two further runs of the same command produced byte-identical JSON and tables.
 
+![Completion and false acceptance by worker, team size and step budget, with 95% intervals](team-sweep-results.svg)
+
+Figure: every cell of `docs/team-sweep-results.json`, from the scripted model (scripted agents, no real model was run). Points are rates, bars are the 95% Wilson intervals stored in the JSON. Drawn by `tools/plot_sweep.py`; a test checks that this file equals the script output.
+
 ## What the axes mean in this suite
 
 - Team size is the number of agents the team model can express. The model has one worker slot and one reviewer slot, so there are two sizes: 1 = the worker alone (its first `done` is submitted as final, no review), 2 = the worker plus a reviewer (here the `strict` scripted reviewer). More workers or more reviewers cannot be expressed without new semantics, so they are not swept.

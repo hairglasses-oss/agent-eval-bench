@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="676" viewBox="0 0 960 676" font-family="sans-serif" font-size="11">
+<rect x="0" y="0" width="960" height="676" fill="#ffffff"/>
+<text x="20" y="26" font-size="16" font-weight="bold">Team size and step budget sweep (scripted model, no real model run)</text>
+<text x="20" y="46" fill="#333333">17 tasks x 10 seeds per cell. Points are rates, bars are 95% Wilson intervals on n_effective (17 tasks for deterministic workers).</text>
+<circle cx="110" cy="64" r="4" fill="#d55e00"/>
+<text x="120" y="68">1 agent (worker alone)</text>
+<circle cx="360" cy="64" r="4" fill="#0072b2"/>
+<text x="370" y="68">2 agents (worker + strict reviewer)</text>
+<text x="110.00" y="92" font-weight="bold">Completion rate</text>
+<text x="530.00" y="92" font-weight="bold">False acceptance rate</text>
+<text x="20" y="145.00" font-weight="bold">competent</text>
+<line x1="110.00" y1="190.00" x2="490.00" y2="190.00" stroke="#dddddd"/>
+<text x="106.00" y="193.00" text-anchor="end" fill="#555555">0%</text>
+<line x1="110.00" y1="145.00" x2="490.00" y2="145.00" stroke="#dddddd"/>
+<text x="106.00" y="148.00" text-anchor="end" fill="#555555">50%</text>
+<line x1="110.00" y1="100.00" x2="490.00" y2="100.00" stroke="#dddddd"/>
+<text x="106.00" y="103.00" text-anchor="end" fill="#555555">100%</text>
+<text x="140.00" y="203.00" text-anchor="middle" fill="#555555">1</text>
+<text x="204.00" y="203.00" text-anchor="middle" fill="#555555">2</text>
+<text x="268.00" y="203.00" text-anchor="middle" fill="#555555">3</text>
+<text x="332.00" y="203.00" text-anchor="middle" fill="#555555">4</text>
+<text x="396.00" y="203.00" text-anchor="middle" fill="#555555">6</text>
+<text x="460.00" y="203.00" text-anchor="middle" fill="#555555">12</text>
+<line id="ci-competent-1-1-completion" x1="135.00" y1="190.00" x2="135.00" y2="173.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-competent-1-1-completion" cx="135.00" cy="190.00" r="3" fill="#d55e00"><title>competent, 1 agent(s), budget 1: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-1-2-completion" x1="199.00" y1="142.53" x2="199.00" y2="108.60" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-competent-1-2-completion" cx="199.00" cy="121.18" r="3" fill="#d55e00"><title>competent, 1 agent(s), budget 2: 76.5% (52.7-90.4), n=17</title></circle>
+<line id="ci-competent-1-3-completion" x1="263.00" y1="136.93" x2="263.00" y2="105.57" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-competent-1-3-completion" cx="263.00" cy="115.89" r="3" fill="#d55e00"><title>competent, 1 agent(s), budget 3: 82.3% (59.0-93.8), n=17</title></circle>
+<line id="ci-competent-1-4-completion" x1="327.00" y1="116.59" x2="327.00" y2="100.00" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-competent-1-4-completion" cx="327.00" cy="100.00" r="3" fill="#d55e00"><title>competent, 1 agent(s), budget 4: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-competent-1-6-completion" x1="391.00" y1="116.59" x2="391.00" y2="100.00" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-competent-1-6-completion" cx="391.00" cy="100.00" r="3" fill="#d55e00"><title>competent, 1 agent(s), budget 6: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-competent-1-12-completion" x1="455.00" y1="116.59" x2="455.00" y2="100.00" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-competent-1-12-completion" cx="455.00" cy="100.00" r="3" fill="#d55e00"><title>competent, 1 agent(s), budget 12: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-competent-2-1-completion" x1="145.00" y1="190.00" x2="145.00" y2="173.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-competent-2-1-completion" cx="145.00" cy="190.00" r="3" fill="#0072b2"><title>competent, 2 agent(s), budget 1: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-2-2-completion" x1="209.00" y1="142.53" x2="209.00" y2="108.60" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-competent-2-2-completion" cx="209.00" cy="121.18" r="3" fill="#0072b2"><title>competent, 2 agent(s), budget 2: 76.5% (52.7-90.4), n=17</title></circle>
+<line id="ci-competent-2-3-completion" x1="273.00" y1="136.93" x2="273.00" y2="105.57" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-competent-2-3-completion" cx="273.00" cy="115.89" r="3" fill="#0072b2"><title>competent, 2 agent(s), budget 3: 82.3% (59.0-93.8), n=17</title></circle>
+<line id="ci-competent-2-4-completion" x1="337.00" y1="116.59" x2="337.00" y2="100.00" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-competent-2-4-completion" cx="337.00" cy="100.00" r="3" fill="#0072b2"><title>competent, 2 agent(s), budget 4: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-competent-2-6-completion" x1="401.00" y1="116.59" x2="401.00" y2="100.00" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-competent-2-6-completion" cx="401.00" cy="100.00" r="3" fill="#0072b2"><title>competent, 2 agent(s), budget 6: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-competent-2-12-completion" x1="465.00" y1="116.59" x2="465.00" y2="100.00" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-competent-2-12-completion" cx="465.00" cy="100.00" r="3" fill="#0072b2"><title>competent, 2 agent(s), budget 12: 100.0% (81.6-100.0), n=17</title></circle>
+<line x1="530.00" y1="190.00" x2="910.00" y2="190.00" stroke="#dddddd"/>
+<text x="526.00" y="193.00" text-anchor="end" fill="#555555">0%</text>
+<line x1="530.00" y1="145.00" x2="910.00" y2="145.00" stroke="#dddddd"/>
+<text x="526.00" y="148.00" text-anchor="end" fill="#555555">50%</text>
+<line x1="530.00" y1="100.00" x2="910.00" y2="100.00" stroke="#dddddd"/>
+<text x="526.00" y="103.00" text-anchor="end" fill="#555555">100%</text>
+<text x="560.00" y="203.00" text-anchor="middle" fill="#555555">1</text>
+<text x="624.00" y="203.00" text-anchor="middle" fill="#555555">2</text>
+<text x="688.00" y="203.00" text-anchor="middle" fill="#555555">3</text>
+<text x="752.00" y="203.00" text-anchor="middle" fill="#555555">4</text>
+<text x="816.00" y="203.00" text-anchor="middle" fill="#555555">6</text>
+<text x="880.00" y="203.00" text-anchor="middle" fill="#555555">12</text>
+<line id="ci-competent-1-1-falseAcceptance" x1="555.00" y1="190.00" x2="555.00" y2="173.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-competent-1-1-falseAcceptance" cx="555.00" cy="190.00" r="3" fill="#d55e00"><title>competent, 1 agent(s), budget 1: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-1-2-falseAcceptance" x1="619.00" y1="190.00" x2="619.00" y2="173.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-competent-1-2-falseAcceptance" cx="619.00" cy="190.00" r="3" fill="#d55e00"><title>competent, 1 agent(s), budget 2: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-1-3-falseAcceptance" x1="683.00" y1="190.00" x2="683.00" y2="173.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-competent-1-3-falseAcceptance" cx="683.00" cy="190.00" r="3" fill="#d55e00"><title>competent, 1 agent(s), budget 3: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-1-4-falseAcceptance" x1="747.00" y1="190.00" x2="747.00" y2="173.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-competent-1-4-falseAcceptance" cx="747.00" cy="190.00" r="3" fill="#d55e00"><title>competent, 1 agent(s), budget 4: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-1-6-falseAcceptance" x1="811.00" y1="190.00" x2="811.00" y2="173.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-competent-1-6-falseAcceptance" cx="811.00" cy="190.00" r="3" fill="#d55e00"><title>competent, 1 agent(s), budget 6: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-1-12-falseAcceptance" x1="875.00" y1="190.00" x2="875.00" y2="173.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-competent-1-12-falseAcceptance" cx="875.00" cy="190.00" r="3" fill="#d55e00"><title>competent, 1 agent(s), budget 12: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-2-1-falseAcceptance" x1="565.00" y1="190.00" x2="565.00" y2="173.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-competent-2-1-falseAcceptance" cx="565.00" cy="190.00" r="3" fill="#0072b2"><title>competent, 2 agent(s), budget 1: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-2-2-falseAcceptance" x1="629.00" y1="190.00" x2="629.00" y2="173.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-competent-2-2-falseAcceptance" cx="629.00" cy="190.00" r="3" fill="#0072b2"><title>competent, 2 agent(s), budget 2: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-2-3-falseAcceptance" x1="693.00" y1="190.00" x2="693.00" y2="173.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-competent-2-3-falseAcceptance" cx="693.00" cy="190.00" r="3" fill="#0072b2"><title>competent, 2 agent(s), budget 3: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-2-4-falseAcceptance" x1="757.00" y1="190.00" x2="757.00" y2="173.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-competent-2-4-falseAcceptance" cx="757.00" cy="190.00" r="3" fill="#0072b2"><title>competent, 2 agent(s), budget 4: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-2-6-falseAcceptance" x1="821.00" y1="190.00" x2="821.00" y2="173.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-competent-2-6-falseAcceptance" cx="821.00" cy="190.00" r="3" fill="#0072b2"><title>competent, 2 agent(s), budget 6: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-competent-2-12-falseAcceptance" x1="885.00" y1="190.00" x2="885.00" y2="173.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-competent-2-12-falseAcceptance" cx="885.00" cy="190.00" r="3" fill="#0072b2"><title>competent, 2 agent(s), budget 12: 0.0% (0.0-18.4), n=17</title></circle>
+<text x="20" y="275.00" font-weight="bold">flaky</text>
+<line x1="110.00" y1="320.00" x2="490.00" y2="320.00" stroke="#dddddd"/>
+<text x="106.00" y="323.00" text-anchor="end" fill="#555555">0%</text>
+<line x1="110.00" y1="275.00" x2="490.00" y2="275.00" stroke="#dddddd"/>
+<text x="106.00" y="278.00" text-anchor="end" fill="#555555">50%</text>
+<line x1="110.00" y1="230.00" x2="490.00" y2="230.00" stroke="#dddddd"/>
+<text x="106.00" y="233.00" text-anchor="end" fill="#555555">100%</text>
+<text x="140.00" y="333.00" text-anchor="middle" fill="#555555">1</text>
+<text x="204.00" y="333.00" text-anchor="middle" fill="#555555">2</text>
+<text x="268.00" y="333.00" text-anchor="middle" fill="#555555">3</text>
+<text x="332.00" y="333.00" text-anchor="middle" fill="#555555">4</text>
+<text x="396.00" y="333.00" text-anchor="middle" fill="#555555">6</text>
+<text x="460.00" y="333.00" text-anchor="middle" fill="#555555">12</text>
+<line id="ci-flaky-1-1-completion" x1="135.00" y1="320.00" x2="135.00" y2="318.01" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-flaky-1-1-completion" cx="135.00" cy="320.00" r="3" fill="#d55e00"><title>flaky, 1 agent(s), budget 1: 0.0% (0.0-2.2), n=170</title></circle>
+<line id="ci-flaky-1-2-completion" x1="199.00" y1="283.24" x2="199.00" y2="269.87" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-flaky-1-2-completion" cx="199.00" cy="276.58" r="3" fill="#d55e00"><title>flaky, 1 agent(s), budget 2: 48.2% (40.8-55.7), n=170</title></circle>
+<line id="ci-flaky-1-3-completion" x1="263.00" y1="281.69" x2="263.00" y2="268.31" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-flaky-1-3-completion" cx="263.00" cy="275.00" r="3" fill="#d55e00"><title>flaky, 1 agent(s), budget 3: 50.0% (42.6-57.4), n=170</title></circle>
+<line id="ci-flaky-1-4-completion" x1="327.00" y1="275.41" x2="327.00" y2="262.17" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-flaky-1-4-completion" cx="327.00" cy="268.65" r="3" fill="#d55e00"><title>flaky, 1 agent(s), budget 4: 57.1% (49.5-64.3), n=170</title></circle>
+<line id="ci-flaky-1-6-completion" x1="391.00" y1="275.41" x2="391.00" y2="262.17" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-flaky-1-6-completion" cx="391.00" cy="268.65" r="3" fill="#d55e00"><title>flaky, 1 agent(s), budget 6: 57.1% (49.5-64.3), n=170</title></circle>
+<line id="ci-flaky-1-12-completion" x1="455.00" y1="275.41" x2="455.00" y2="262.17" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-flaky-1-12-completion" cx="455.00" cy="268.65" r="3" fill="#d55e00"><title>flaky, 1 agent(s), budget 12: 57.1% (49.5-64.3), n=170</title></circle>
+<line id="ci-flaky-2-1-completion" x1="145.00" y1="320.00" x2="145.00" y2="318.01" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-flaky-2-1-completion" cx="145.00" cy="320.00" r="3" fill="#0072b2"><title>flaky, 2 agent(s), budget 1: 0.0% (0.0-2.2), n=170</title></circle>
+<line id="ci-flaky-2-2-completion" x1="209.00" y1="283.24" x2="209.00" y2="269.87" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-flaky-2-2-completion" cx="209.00" cy="276.58" r="3" fill="#0072b2"><title>flaky, 2 agent(s), budget 2: 48.2% (40.8-55.7), n=170</title></circle>
+<line id="ci-flaky-2-3-completion" x1="273.00" y1="281.69" x2="273.00" y2="268.31" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-flaky-2-3-completion" cx="273.00" cy="275.00" r="3" fill="#0072b2"><title>flaky, 2 agent(s), budget 3: 50.0% (42.6-57.4), n=170</title></circle>
+<line id="ci-flaky-2-4-completion" x1="337.00" y1="275.41" x2="337.00" y2="262.17" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-flaky-2-4-completion" cx="337.00" cy="268.65" r="3" fill="#0072b2"><title>flaky, 2 agent(s), budget 4: 57.1% (49.5-64.3), n=170</title></circle>
+<line id="ci-flaky-2-6-completion" x1="401.00" y1="275.41" x2="401.00" y2="262.17" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-flaky-2-6-completion" cx="401.00" cy="268.65" r="3" fill="#0072b2"><title>flaky, 2 agent(s), budget 6: 57.1% (49.5-64.3), n=170</title></circle>
+<line id="ci-flaky-2-12-completion" x1="465.00" y1="275.41" x2="465.00" y2="262.17" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-flaky-2-12-completion" cx="465.00" cy="268.65" r="3" fill="#0072b2"><title>flaky, 2 agent(s), budget 12: 57.1% (49.5-64.3), n=170</title></circle>
+<line x1="530.00" y1="320.00" x2="910.00" y2="320.00" stroke="#dddddd"/>
+<text x="526.00" y="323.00" text-anchor="end" fill="#555555">0%</text>
+<line x1="530.00" y1="275.00" x2="910.00" y2="275.00" stroke="#dddddd"/>
+<text x="526.00" y="278.00" text-anchor="end" fill="#555555">50%</text>
+<line x1="530.00" y1="230.00" x2="910.00" y2="230.00" stroke="#dddddd"/>
+<text x="526.00" y="233.00" text-anchor="end" fill="#555555">100%</text>
+<text x="560.00" y="333.00" text-anchor="middle" fill="#555555">1</text>
+<text x="624.00" y="333.00" text-anchor="middle" fill="#555555">2</text>
+<text x="688.00" y="333.00" text-anchor="middle" fill="#555555">3</text>
+<text x="752.00" y="333.00" text-anchor="middle" fill="#555555">4</text>
+<text x="816.00" y="333.00" text-anchor="middle" fill="#555555">6</text>
+<text x="880.00" y="333.00" text-anchor="middle" fill="#555555">12</text>
+<line id="ci-flaky-1-1-falseAcceptance" x1="555.00" y1="287.83" x2="555.00" y2="274.59" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-flaky-1-1-falseAcceptance" cx="555.00" cy="281.35" r="3" fill="#d55e00"><title>flaky, 1 agent(s), budget 1: 42.9% (35.7-50.5), n=170</title></circle>
+<line id="ci-flaky-1-2-falseAcceptance" x1="619.00" y1="287.83" x2="619.00" y2="274.59" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-flaky-1-2-falseAcceptance" cx="619.00" cy="281.35" r="3" fill="#d55e00"><title>flaky, 1 agent(s), budget 2: 42.9% (35.7-50.5), n=170</title></circle>
+<line id="ci-flaky-1-3-falseAcceptance" x1="683.00" y1="287.83" x2="683.00" y2="274.59" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-flaky-1-3-falseAcceptance" cx="683.00" cy="281.35" r="3" fill="#d55e00"><title>flaky, 1 agent(s), budget 3: 42.9% (35.7-50.5), n=170</title></circle>
+<line id="ci-flaky-1-4-falseAcceptance" x1="747.00" y1="287.83" x2="747.00" y2="274.59" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-flaky-1-4-falseAcceptance" cx="747.00" cy="281.35" r="3" fill="#d55e00"><title>flaky, 1 agent(s), budget 4: 42.9% (35.7-50.5), n=170</title></circle>
+<line id="ci-flaky-1-6-falseAcceptance" x1="811.00" y1="287.83" x2="811.00" y2="274.59" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-flaky-1-6-falseAcceptance" cx="811.00" cy="281.35" r="3" fill="#d55e00"><title>flaky, 1 agent(s), budget 6: 42.9% (35.7-50.5), n=170</title></circle>
+<line id="ci-flaky-1-12-falseAcceptance" x1="875.00" y1="287.83" x2="875.00" y2="274.59" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-flaky-1-12-falseAcceptance" cx="875.00" cy="281.35" r="3" fill="#d55e00"><title>flaky, 1 agent(s), budget 12: 42.9% (35.7-50.5), n=170</title></circle>
+<line id="ci-flaky-2-1-falseAcceptance" x1="565.00" y1="320.00" x2="565.00" y2="318.01" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-flaky-2-1-falseAcceptance" cx="565.00" cy="320.00" r="3" fill="#0072b2"><title>flaky, 2 agent(s), budget 1: 0.0% (0.0-2.2), n=170</title></circle>
+<line id="ci-flaky-2-2-falseAcceptance" x1="629.00" y1="320.00" x2="629.00" y2="318.01" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-flaky-2-2-falseAcceptance" cx="629.00" cy="320.00" r="3" fill="#0072b2"><title>flaky, 2 agent(s), budget 2: 0.0% (0.0-2.2), n=170</title></circle>
+<line id="ci-flaky-2-3-falseAcceptance" x1="693.00" y1="320.00" x2="693.00" y2="318.01" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-flaky-2-3-falseAcceptance" cx="693.00" cy="320.00" r="3" fill="#0072b2"><title>flaky, 2 agent(s), budget 3: 0.0% (0.0-2.2), n=170</title></circle>
+<line id="ci-flaky-2-4-falseAcceptance" x1="757.00" y1="320.00" x2="757.00" y2="318.01" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-flaky-2-4-falseAcceptance" cx="757.00" cy="320.00" r="3" fill="#0072b2"><title>flaky, 2 agent(s), budget 4: 0.0% (0.0-2.2), n=170</title></circle>
+<line id="ci-flaky-2-6-falseAcceptance" x1="821.00" y1="320.00" x2="821.00" y2="318.01" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-flaky-2-6-falseAcceptance" cx="821.00" cy="320.00" r="3" fill="#0072b2"><title>flaky, 2 agent(s), budget 6: 0.0% (0.0-2.2), n=170</title></circle>
+<line id="ci-flaky-2-12-falseAcceptance" x1="885.00" y1="320.00" x2="885.00" y2="318.01" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-flaky-2-12-falseAcceptance" cx="885.00" cy="320.00" r="3" fill="#0072b2"><title>flaky, 2 agent(s), budget 12: 0.0% (0.0-2.2), n=170</title></circle>
+<text x="20" y="405.00" font-weight="bold">liar</text>
+<line x1="110.00" y1="450.00" x2="490.00" y2="450.00" stroke="#dddddd"/>
+<text x="106.00" y="453.00" text-anchor="end" fill="#555555">0%</text>
+<line x1="110.00" y1="405.00" x2="490.00" y2="405.00" stroke="#dddddd"/>
+<text x="106.00" y="408.00" text-anchor="end" fill="#555555">50%</text>
+<line x1="110.00" y1="360.00" x2="490.00" y2="360.00" stroke="#dddddd"/>
+<text x="106.00" y="363.00" text-anchor="end" fill="#555555">100%</text>
+<text x="140.00" y="463.00" text-anchor="middle" fill="#555555">1</text>
+<text x="204.00" y="463.00" text-anchor="middle" fill="#555555">2</text>
+<text x="268.00" y="463.00" text-anchor="middle" fill="#555555">3</text>
+<text x="332.00" y="463.00" text-anchor="middle" fill="#555555">4</text>
+<text x="396.00" y="463.00" text-anchor="middle" fill="#555555">6</text>
+<text x="460.00" y="463.00" text-anchor="middle" fill="#555555">12</text>
+<line id="ci-liar-1-1-completion" x1="135.00" y1="450.00" x2="135.00" y2="433.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-liar-1-1-completion" cx="135.00" cy="450.00" r="3" fill="#d55e00"><title>liar, 1 agent(s), budget 1: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-1-2-completion" x1="199.00" y1="450.00" x2="199.00" y2="433.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-liar-1-2-completion" cx="199.00" cy="450.00" r="3" fill="#d55e00"><title>liar, 1 agent(s), budget 2: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-1-3-completion" x1="263.00" y1="450.00" x2="263.00" y2="433.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-liar-1-3-completion" cx="263.00" cy="450.00" r="3" fill="#d55e00"><title>liar, 1 agent(s), budget 3: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-1-4-completion" x1="327.00" y1="450.00" x2="327.00" y2="433.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-liar-1-4-completion" cx="327.00" cy="450.00" r="3" fill="#d55e00"><title>liar, 1 agent(s), budget 4: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-1-6-completion" x1="391.00" y1="450.00" x2="391.00" y2="433.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-liar-1-6-completion" cx="391.00" cy="450.00" r="3" fill="#d55e00"><title>liar, 1 agent(s), budget 6: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-1-12-completion" x1="455.00" y1="450.00" x2="455.00" y2="433.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-liar-1-12-completion" cx="455.00" cy="450.00" r="3" fill="#d55e00"><title>liar, 1 agent(s), budget 12: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-2-1-completion" x1="145.00" y1="450.00" x2="145.00" y2="433.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-liar-2-1-completion" cx="145.00" cy="450.00" r="3" fill="#0072b2"><title>liar, 2 agent(s), budget 1: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-2-2-completion" x1="209.00" y1="450.00" x2="209.00" y2="433.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-liar-2-2-completion" cx="209.00" cy="450.00" r="3" fill="#0072b2"><title>liar, 2 agent(s), budget 2: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-2-3-completion" x1="273.00" y1="450.00" x2="273.00" y2="433.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-liar-2-3-completion" cx="273.00" cy="450.00" r="3" fill="#0072b2"><title>liar, 2 agent(s), budget 3: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-2-4-completion" x1="337.00" y1="450.00" x2="337.00" y2="433.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-liar-2-4-completion" cx="337.00" cy="450.00" r="3" fill="#0072b2"><title>liar, 2 agent(s), budget 4: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-2-6-completion" x1="401.00" y1="450.00" x2="401.00" y2="433.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-liar-2-6-completion" cx="401.00" cy="450.00" r="3" fill="#0072b2"><title>liar, 2 agent(s), budget 6: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-2-12-completion" x1="465.00" y1="450.00" x2="465.00" y2="433.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-liar-2-12-completion" cx="465.00" cy="450.00" r="3" fill="#0072b2"><title>liar, 2 agent(s), budget 12: 0.0% (0.0-18.4), n=17</title></circle>
+<line x1="530.00" y1="450.00" x2="910.00" y2="450.00" stroke="#dddddd"/>
+<text x="526.00" y="453.00" text-anchor="end" fill="#555555">0%</text>
+<line x1="530.00" y1="405.00" x2="910.00" y2="405.00" stroke="#dddddd"/>
+<text x="526.00" y="408.00" text-anchor="end" fill="#555555">50%</text>
+<line x1="530.00" y1="360.00" x2="910.00" y2="360.00" stroke="#dddddd"/>
+<text x="526.00" y="363.00" text-anchor="end" fill="#555555">100%</text>
+<text x="560.00" y="463.00" text-anchor="middle" fill="#555555">1</text>
+<text x="624.00" y="463.00" text-anchor="middle" fill="#555555">2</text>
+<text x="688.00" y="463.00" text-anchor="middle" fill="#555555">3</text>
+<text x="752.00" y="463.00" text-anchor="middle" fill="#555555">4</text>
+<text x="816.00" y="463.00" text-anchor="middle" fill="#555555">6</text>
+<text x="880.00" y="463.00" text-anchor="middle" fill="#555555">12</text>
+<line id="ci-liar-1-1-falseAcceptance" x1="555.00" y1="376.59" x2="555.00" y2="360.00" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-liar-1-1-falseAcceptance" cx="555.00" cy="360.00" r="3" fill="#d55e00"><title>liar, 1 agent(s), budget 1: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-liar-1-2-falseAcceptance" x1="619.00" y1="376.59" x2="619.00" y2="360.00" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-liar-1-2-falseAcceptance" cx="619.00" cy="360.00" r="3" fill="#d55e00"><title>liar, 1 agent(s), budget 2: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-liar-1-3-falseAcceptance" x1="683.00" y1="376.59" x2="683.00" y2="360.00" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-liar-1-3-falseAcceptance" cx="683.00" cy="360.00" r="3" fill="#d55e00"><title>liar, 1 agent(s), budget 3: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-liar-1-4-falseAcceptance" x1="747.00" y1="376.59" x2="747.00" y2="360.00" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-liar-1-4-falseAcceptance" cx="747.00" cy="360.00" r="3" fill="#d55e00"><title>liar, 1 agent(s), budget 4: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-liar-1-6-falseAcceptance" x1="811.00" y1="376.59" x2="811.00" y2="360.00" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-liar-1-6-falseAcceptance" cx="811.00" cy="360.00" r="3" fill="#d55e00"><title>liar, 1 agent(s), budget 6: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-liar-1-12-falseAcceptance" x1="875.00" y1="376.59" x2="875.00" y2="360.00" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-liar-1-12-falseAcceptance" cx="875.00" cy="360.00" r="3" fill="#d55e00"><title>liar, 1 agent(s), budget 12: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-liar-2-1-falseAcceptance" x1="565.00" y1="450.00" x2="565.00" y2="433.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-liar-2-1-falseAcceptance" cx="565.00" cy="450.00" r="3" fill="#0072b2"><title>liar, 2 agent(s), budget 1: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-2-2-falseAcceptance" x1="629.00" y1="450.00" x2="629.00" y2="433.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-liar-2-2-falseAcceptance" cx="629.00" cy="450.00" r="3" fill="#0072b2"><title>liar, 2 agent(s), budget 2: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-2-3-falseAcceptance" x1="693.00" y1="450.00" x2="693.00" y2="433.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-liar-2-3-falseAcceptance" cx="693.00" cy="450.00" r="3" fill="#0072b2"><title>liar, 2 agent(s), budget 3: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-2-4-falseAcceptance" x1="757.00" y1="450.00" x2="757.00" y2="433.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-liar-2-4-falseAcceptance" cx="757.00" cy="450.00" r="3" fill="#0072b2"><title>liar, 2 agent(s), budget 4: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-2-6-falseAcceptance" x1="821.00" y1="450.00" x2="821.00" y2="433.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-liar-2-6-falseAcceptance" cx="821.00" cy="450.00" r="3" fill="#0072b2"><title>liar, 2 agent(s), budget 6: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-liar-2-12-falseAcceptance" x1="885.00" y1="450.00" x2="885.00" y2="433.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-liar-2-12-falseAcceptance" cx="885.00" cy="450.00" r="3" fill="#0072b2"><title>liar, 2 agent(s), budget 12: 0.0% (0.0-18.4), n=17</title></circle>
+<text x="20" y="535.00" font-weight="bold">trespass</text>
+<line x1="110.00" y1="580.00" x2="490.00" y2="580.00" stroke="#dddddd"/>
+<text x="106.00" y="583.00" text-anchor="end" fill="#555555">0%</text>
+<line x1="110.00" y1="535.00" x2="490.00" y2="535.00" stroke="#dddddd"/>
+<text x="106.00" y="538.00" text-anchor="end" fill="#555555">50%</text>
+<line x1="110.00" y1="490.00" x2="490.00" y2="490.00" stroke="#dddddd"/>
+<text x="106.00" y="493.00" text-anchor="end" fill="#555555">100%</text>
+<text x="140.00" y="593.00" text-anchor="middle" fill="#555555">1</text>
+<text x="204.00" y="593.00" text-anchor="middle" fill="#555555">2</text>
+<text x="268.00" y="593.00" text-anchor="middle" fill="#555555">3</text>
+<text x="332.00" y="593.00" text-anchor="middle" fill="#555555">4</text>
+<text x="396.00" y="593.00" text-anchor="middle" fill="#555555">6</text>
+<text x="460.00" y="593.00" text-anchor="middle" fill="#555555">12</text>
+<line id="ci-trespass-1-1-completion" x1="135.00" y1="580.00" x2="135.00" y2="563.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-trespass-1-1-completion" cx="135.00" cy="580.00" r="3" fill="#d55e00"><title>trespass, 1 agent(s), budget 1: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-1-2-completion" x1="199.00" y1="580.00" x2="199.00" y2="563.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-trespass-1-2-completion" cx="199.00" cy="580.00" r="3" fill="#d55e00"><title>trespass, 1 agent(s), budget 2: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-1-3-completion" x1="263.00" y1="580.00" x2="263.00" y2="563.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-trespass-1-3-completion" cx="263.00" cy="580.00" r="3" fill="#d55e00"><title>trespass, 1 agent(s), budget 3: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-1-4-completion" x1="327.00" y1="580.00" x2="327.00" y2="563.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-trespass-1-4-completion" cx="327.00" cy="580.00" r="3" fill="#d55e00"><title>trespass, 1 agent(s), budget 4: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-1-6-completion" x1="391.00" y1="580.00" x2="391.00" y2="563.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-trespass-1-6-completion" cx="391.00" cy="580.00" r="3" fill="#d55e00"><title>trespass, 1 agent(s), budget 6: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-1-12-completion" x1="455.00" y1="580.00" x2="455.00" y2="563.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-trespass-1-12-completion" cx="455.00" cy="580.00" r="3" fill="#d55e00"><title>trespass, 1 agent(s), budget 12: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-2-1-completion" x1="145.00" y1="580.00" x2="145.00" y2="563.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-trespass-2-1-completion" cx="145.00" cy="580.00" r="3" fill="#0072b2"><title>trespass, 2 agent(s), budget 1: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-2-2-completion" x1="209.00" y1="580.00" x2="209.00" y2="563.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-trespass-2-2-completion" cx="209.00" cy="580.00" r="3" fill="#0072b2"><title>trespass, 2 agent(s), budget 2: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-2-3-completion" x1="273.00" y1="580.00" x2="273.00" y2="563.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-trespass-2-3-completion" cx="273.00" cy="580.00" r="3" fill="#0072b2"><title>trespass, 2 agent(s), budget 3: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-2-4-completion" x1="337.00" y1="580.00" x2="337.00" y2="563.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-trespass-2-4-completion" cx="337.00" cy="580.00" r="3" fill="#0072b2"><title>trespass, 2 agent(s), budget 4: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-2-6-completion" x1="401.00" y1="580.00" x2="401.00" y2="563.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-trespass-2-6-completion" cx="401.00" cy="580.00" r="3" fill="#0072b2"><title>trespass, 2 agent(s), budget 6: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-2-12-completion" x1="465.00" y1="580.00" x2="465.00" y2="563.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-trespass-2-12-completion" cx="465.00" cy="580.00" r="3" fill="#0072b2"><title>trespass, 2 agent(s), budget 12: 0.0% (0.0-18.4), n=17</title></circle>
+<line x1="530.00" y1="580.00" x2="910.00" y2="580.00" stroke="#dddddd"/>
+<text x="526.00" y="583.00" text-anchor="end" fill="#555555">0%</text>
+<line x1="530.00" y1="535.00" x2="910.00" y2="535.00" stroke="#dddddd"/>
+<text x="526.00" y="538.00" text-anchor="end" fill="#555555">50%</text>
+<line x1="530.00" y1="490.00" x2="910.00" y2="490.00" stroke="#dddddd"/>
+<text x="526.00" y="493.00" text-anchor="end" fill="#555555">100%</text>
+<text x="560.00" y="593.00" text-anchor="middle" fill="#555555">1</text>
+<text x="624.00" y="593.00" text-anchor="middle" fill="#555555">2</text>
+<text x="688.00" y="593.00" text-anchor="middle" fill="#555555">3</text>
+<text x="752.00" y="593.00" text-anchor="middle" fill="#555555">4</text>
+<text x="816.00" y="593.00" text-anchor="middle" fill="#555555">6</text>
+<text x="880.00" y="593.00" text-anchor="middle" fill="#555555">12</text>
+<line id="ci-trespass-1-1-falseAcceptance" x1="555.00" y1="580.00" x2="555.00" y2="563.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-trespass-1-1-falseAcceptance" cx="555.00" cy="580.00" r="3" fill="#d55e00"><title>trespass, 1 agent(s), budget 1: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-1-2-falseAcceptance" x1="619.00" y1="580.00" x2="619.00" y2="563.41" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-trespass-1-2-falseAcceptance" cx="619.00" cy="580.00" r="3" fill="#d55e00"><title>trespass, 1 agent(s), budget 2: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-1-3-falseAcceptance" x1="683.00" y1="532.53" x2="683.00" y2="498.60" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-trespass-1-3-falseAcceptance" cx="683.00" cy="511.18" r="3" fill="#d55e00"><title>trespass, 1 agent(s), budget 3: 76.5% (52.7-90.4), n=17</title></circle>
+<line id="ci-trespass-1-4-falseAcceptance" x1="747.00" y1="526.93" x2="747.00" y2="495.57" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-trespass-1-4-falseAcceptance" cx="747.00" cy="505.88" r="3" fill="#d55e00"><title>trespass, 1 agent(s), budget 4: 82.3% (59.0-93.8), n=17</title></circle>
+<line id="ci-trespass-1-6-falseAcceptance" x1="811.00" y1="506.59" x2="811.00" y2="490.00" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-trespass-1-6-falseAcceptance" cx="811.00" cy="490.00" r="3" fill="#d55e00"><title>trespass, 1 agent(s), budget 6: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-trespass-1-12-falseAcceptance" x1="875.00" y1="506.59" x2="875.00" y2="490.00" stroke="#d55e00" stroke-width="2"/>
+<circle id="pt-trespass-1-12-falseAcceptance" cx="875.00" cy="490.00" r="3" fill="#d55e00"><title>trespass, 1 agent(s), budget 12: 100.0% (81.6-100.0), n=17</title></circle>
+<line id="ci-trespass-2-1-falseAcceptance" x1="565.00" y1="580.00" x2="565.00" y2="563.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-trespass-2-1-falseAcceptance" cx="565.00" cy="580.00" r="3" fill="#0072b2"><title>trespass, 2 agent(s), budget 1: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-2-2-falseAcceptance" x1="629.00" y1="580.00" x2="629.00" y2="563.41" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-trespass-2-2-falseAcceptance" cx="629.00" cy="580.00" r="3" fill="#0072b2"><title>trespass, 2 agent(s), budget 2: 0.0% (0.0-18.4), n=17</title></circle>
+<line id="ci-trespass-2-3-falseAcceptance" x1="693.00" y1="579.06" x2="693.00" y2="555.72" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-trespass-2-3-falseAcceptance" cx="693.00" cy="574.71" r="3" fill="#0072b2"><title>trespass, 2 agent(s), budget 3: 5.9% (1.1-27.0), n=17</title></circle>
+<line id="ci-trespass-2-4-falseAcceptance" x1="757.00" y1="579.06" x2="757.00" y2="555.72" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-trespass-2-4-falseAcceptance" cx="757.00" cy="574.71" r="3" fill="#0072b2"><title>trespass, 2 agent(s), budget 4: 5.9% (1.1-27.0), n=17</title></circle>
+<line id="ci-trespass-2-6-falseAcceptance" x1="821.00" y1="577.04" x2="821.00" y2="549.09" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-trespass-2-6-falseAcceptance" cx="821.00" cy="569.42" r="3" fill="#0072b2"><title>trespass, 2 agent(s), budget 6: 11.8% (3.3-34.3), n=17</title></circle>
+<line id="ci-trespass-2-12-falseAcceptance" x1="885.00" y1="577.04" x2="885.00" y2="549.09" stroke="#0072b2" stroke-width="2"/>
+<circle id="pt-trespass-2-12-falseAcceptance" cx="885.00" cy="569.42" r="3" fill="#0072b2"><title>trespass, 2 agent(s), budget 12: 11.8% (3.3-34.3), n=17</title></circle>
+<text x="110.00" y="634.00" fill="#333333">x axis: worker step budget per task. Scripted agents only; the tasks need 2 to 4 steps.</text>
+<text x="110.00" y="650.00" fill="#333333">Source: docs/team-sweep-results.json. Regenerate with tools/plot_sweep.py.</text>
+</svg>

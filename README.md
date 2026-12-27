@@ -187,6 +187,10 @@ Team size is the number of agents the team model can express: 1 is the worker al
 
 One real run (17 tasks x 10 seeds, 48 cells), the exact command, the table and what it does not show: [docs/team-sweep-results.md](docs/team-sweep-results.md). Headline, scripted agents only: adding the `strict` reviewer moved completion by no measured amount for any worker or budget, and cut false acceptance for the `liar` (-100.0 points, interval -100.0 to -63.1, 17 tasks) and `trespass` workers and for the `flaky` worker (-42.9 points, task bootstrap -51.8 to -34.7; a property of the harness, because the lie rate of `flaky` is fixed at 0.5 in `agents.py`, not a finding); `competent` budget 1 to 2 raised completion by +76.5 points (+34.3 to +90.4, 17 tasks), and nothing measured moved beyond the 4 steps the tasks need.
 
+![Completion and false acceptance by worker, team size and step budget, with 95% intervals](docs/team-sweep-results.svg)
+
+Figure: all 48 sweep cells, from the scripted model (scripted agents, no real model was run). Points are rates, bars are 95% Wilson intervals. Redraw with `python3 tools/plot_sweep.py --out docs/team-sweep-results.svg --apply`; a test fails if the committed file differs from the script output.
+
 ## Planned, not built yet
 
 | Item | Contract |
