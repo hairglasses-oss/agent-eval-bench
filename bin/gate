@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 GENERIC_HOME_USERS = {"user", "runner", "example", "dev", "alice", "bob"}
 EXTRA_TERMS = [t.strip().lower() for t in os.environ.get("EVAL_BENCH_FORBIDDEN_TERMS", "").split(",") if t.strip()]
-ALLOWED_GITHUB_FILES = {".github/workflows/ci.yml"}
+ALLOWED_GITHUB_FILES = {".github/workflows/ci.yml", ".github/dependabot.yml"}
 HOME_PATH = re.compile("/" + r"(?:home|Users)/([A-Za-z0-9._-]+)/")
 
 
