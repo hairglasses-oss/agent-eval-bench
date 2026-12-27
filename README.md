@@ -249,6 +249,10 @@ Hosted CI (`.github/workflows/ci.yml`) runs the same gate on every push and pull
 | Gemini CLI | Target | Uses `GEMINI.md` mirror and bounded outputs |
 | Antigravity | Target | Uses the `AGENTS.md` mirror and local gate verification |
 
+## How this was built
+
+This project is built with AI coding assistants. The rules for that are in [AI_POLICY.md](AI_POLICY.md), which follows the organization policy: the tool used and how much it did is disclosed in the pull request description, commits carry the human author with no AI or co-author trailers, and every AI-generated module needs deterministic local unit tests plus red-control fixtures that fail closed. What backs the code is checkable without trusting that statement: the tests in `tests/`, the red controls described in [docs/methodology.md](docs/methodology.md), and `./bin/gate --json`, which CI runs on every push and pull request. All results in this repository come from scripted agents, not from a real model.
+
 ## Security, Support & Contributing
 
 - **Security**: Do not file public issues for vulnerabilities. Follow [SECURITY.md](SECURITY.md) (`mitch@hairglasses.studio`).
