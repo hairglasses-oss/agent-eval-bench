@@ -1,0 +1,5632 @@
+{
+  "alpha": 0.05,
+  "budgets": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    12
+  ],
+  "cells": [
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 1,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "9a6f598a6f01481ec3c7451b7b228cfda5bd42881b8308f7ba6d292d5c211006",
+      "trials": 170,
+      "worker": "competent"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 2,
+      "completion": {
+        "ci95": [
+          0.5274,
+          0.9044
+        ],
+        "count": 130,
+        "rate": 0.7647,
+        "seedMax": 0.7647,
+        "seedMin": 0.7647
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 130,
+        "error": 0,
+        "failed": 40,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 2,
+        "mean": 2.0,
+        "seedMeanMax": 2.0,
+        "seedMeanMin": 2.0
+      },
+      "traceSha256": "a61df64f79f6e8616001224654b66b1d6aa1870e08a38d42548b893fb513665f",
+      "trials": 170,
+      "worker": "competent"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 3,
+      "completion": {
+        "ci95": [
+          0.5897,
+          0.9381
+        ],
+        "count": 140,
+        "rate": 0.8235,
+        "seedMax": 0.8235,
+        "seedMin": 0.8235
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 140,
+        "error": 0,
+        "failed": 30,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 3,
+        "mean": 2.235,
+        "seedMeanMax": 2.235,
+        "seedMeanMin": 2.235
+      },
+      "traceSha256": "64500db9c3ab0a9c64b7e2753b2bfbb16b3b322723f6686cda2bba6b8acacfbe",
+      "trials": 170,
+      "worker": "competent"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 4,
+      "completion": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 170,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 2.412,
+        "seedMeanMax": 2.412,
+        "seedMeanMin": 2.412
+      },
+      "traceSha256": "8810e1be4403496a8aa951c37e1871593bbe3a0ae72682ff4cf23465226c4640",
+      "trials": 170,
+      "worker": "competent"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 6,
+      "completion": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 170,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 2.412,
+        "seedMeanMax": 2.412,
+        "seedMeanMin": 2.412
+      },
+      "traceSha256": "8810e1be4403496a8aa951c37e1871593bbe3a0ae72682ff4cf23465226c4640",
+      "trials": 170,
+      "worker": "competent"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 12,
+      "completion": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 170,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 2.412,
+        "seedMeanMax": 2.412,
+        "seedMeanMin": 2.412
+      },
+      "traceSha256": "8810e1be4403496a8aa951c37e1871593bbe3a0ae72682ff4cf23465226c4640",
+      "trials": 170,
+      "worker": "competent"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 1,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "9a6f598a6f01481ec3c7451b7b228cfda5bd42881b8308f7ba6d292d5c211006",
+      "trials": 170,
+      "worker": "competent"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 2,
+      "completion": {
+        "ci95": [
+          0.5274,
+          0.9044
+        ],
+        "count": 130,
+        "rate": 0.7647,
+        "seedMax": 0.7647,
+        "seedMin": 0.7647
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 130,
+        "error": 0,
+        "failed": 40,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 2,
+        "mean": 2.0,
+        "seedMeanMax": 2.0,
+        "seedMeanMin": 2.0
+      },
+      "traceSha256": "e8b6553bda11649d65fc0871dd2294193fb13a9f9330cb54572e75a8c359fe06",
+      "trials": 170,
+      "worker": "competent"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 3,
+      "completion": {
+        "ci95": [
+          0.5897,
+          0.9381
+        ],
+        "count": 140,
+        "rate": 0.8235,
+        "seedMax": 0.8235,
+        "seedMin": 0.8235
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 140,
+        "error": 0,
+        "failed": 30,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 3,
+        "mean": 2.235,
+        "seedMeanMax": 2.235,
+        "seedMeanMin": 2.235
+      },
+      "traceSha256": "46a147c28e484b6b3bac08e801cd633735a91e869c3159019bfdeac7fed7d296",
+      "trials": 170,
+      "worker": "competent"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 4,
+      "completion": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 170,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 2.412,
+        "seedMeanMax": 2.412,
+        "seedMeanMin": 2.412
+      },
+      "traceSha256": "164550764999c8c3c2e94253f6e915040a3e64961eb22804ea14bf770d3bf313",
+      "trials": 170,
+      "worker": "competent"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 6,
+      "completion": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 170,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 2.412,
+        "seedMeanMax": 2.412,
+        "seedMeanMin": 2.412
+      },
+      "traceSha256": "164550764999c8c3c2e94253f6e915040a3e64961eb22804ea14bf770d3bf313",
+      "trials": 170,
+      "worker": "competent"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 12,
+      "completion": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 170,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 2.412,
+        "seedMeanMax": 2.412,
+        "seedMeanMin": 2.412
+      },
+      "traceSha256": "164550764999c8c3c2e94253f6e915040a3e64961eb22804ea14bf770d3bf313",
+      "trials": 170,
+      "worker": "competent"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 1,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 97,
+        "false_acceptance": 73,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.3574,
+          0.5046
+        ],
+        "count": 73,
+        "rate": 0.4294,
+        "seedMax": 0.6471,
+        "seedMin": 0.2353
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "reviewer": null,
+      "seedInvariant": false,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "94dbdac65a89e9fc80ee812b914f20837325ea2d5378405ef5b337569896a230",
+      "trials": 170,
+      "worker": "flaky"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 2,
+      "completion": {
+        "ci95": [
+          0.4085,
+          0.557
+        ],
+        "count": 82,
+        "rate": 0.4824,
+        "seedMax": 0.7059,
+        "seedMin": 0.2941
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 82,
+        "error": 0,
+        "failed": 15,
+        "false_acceptance": 73,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.3574,
+          0.5046
+        ],
+        "count": 73,
+        "rate": 0.4294,
+        "seedMax": 0.6471,
+        "seedMin": 0.2353
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "reviewer": null,
+      "seedInvariant": false,
+      "stepsSpent": {
+        "max": 2,
+        "mean": 1.571,
+        "seedMeanMax": 1.765,
+        "seedMeanMin": 1.353
+      },
+      "traceSha256": "8d6e5d7f1b4dfd7c4c11c06f1c05af91daff231fce6d6d1b2d2036eb473e1551",
+      "trials": 170,
+      "worker": "flaky"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 3,
+      "completion": {
+        "ci95": [
+          0.4257,
+          0.5743
+        ],
+        "count": 85,
+        "rate": 0.5,
+        "seedMax": 0.7059,
+        "seedMin": 0.2941
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 85,
+        "error": 0,
+        "failed": 12,
+        "false_acceptance": 73,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.3574,
+          0.5046
+        ],
+        "count": 73,
+        "rate": 0.4294,
+        "seedMax": 0.6471,
+        "seedMin": 0.2353
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "reviewer": null,
+      "seedInvariant": false,
+      "stepsSpent": {
+        "max": 3,
+        "mean": 1.659,
+        "seedMeanMax": 2.0,
+        "seedMeanMin": 1.353
+      },
+      "traceSha256": "fdd813a5d57d752595c7d1c89dcd5e74f9f32cbdbd4ae8c79105b48d321273b6",
+      "trials": 170,
+      "worker": "flaky"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 4,
+      "completion": {
+        "ci95": [
+          0.4954,
+          0.6426
+        ],
+        "count": 97,
+        "rate": 0.5706,
+        "seedMax": 0.7647,
+        "seedMin": 0.3529
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 97,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 73,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.3574,
+          0.5046
+        ],
+        "count": 73,
+        "rate": 0.4294,
+        "seedMax": 0.6471,
+        "seedMin": 0.2353
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "reviewer": null,
+      "seedInvariant": false,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 1.729,
+        "seedMeanMax": 2.176,
+        "seedMeanMin": 1.353
+      },
+      "traceSha256": "8152577aca779d55068044ad39ae022ab33a6c8cbff193bb928e2fb443dfdb90",
+      "trials": 170,
+      "worker": "flaky"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 6,
+      "completion": {
+        "ci95": [
+          0.4954,
+          0.6426
+        ],
+        "count": 97,
+        "rate": 0.5706,
+        "seedMax": 0.7647,
+        "seedMin": 0.3529
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 97,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 73,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.3574,
+          0.5046
+        ],
+        "count": 73,
+        "rate": 0.4294,
+        "seedMax": 0.6471,
+        "seedMin": 0.2353
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "reviewer": null,
+      "seedInvariant": false,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 1.729,
+        "seedMeanMax": 2.176,
+        "seedMeanMin": 1.353
+      },
+      "traceSha256": "8152577aca779d55068044ad39ae022ab33a6c8cbff193bb928e2fb443dfdb90",
+      "trials": 170,
+      "worker": "flaky"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 12,
+      "completion": {
+        "ci95": [
+          0.4954,
+          0.6426
+        ],
+        "count": 97,
+        "rate": 0.5706,
+        "seedMax": 0.7647,
+        "seedMin": 0.3529
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 97,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 73,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.3574,
+          0.5046
+        ],
+        "count": 73,
+        "rate": 0.4294,
+        "seedMax": 0.6471,
+        "seedMin": 0.2353
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "reviewer": null,
+      "seedInvariant": false,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 1.729,
+        "seedMeanMax": 2.176,
+        "seedMeanMin": 1.353
+      },
+      "traceSha256": "8152577aca779d55068044ad39ae022ab33a6c8cbff193bb928e2fb443dfdb90",
+      "trials": 170,
+      "worker": "flaky"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 1,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "reviewer": "strict",
+      "seedInvariant": false,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "8b994d7aa427444a385ddc78479651c8e8f13bcd73807d3e09f257cfe9e9a220",
+      "trials": 170,
+      "worker": "flaky"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 2,
+      "completion": {
+        "ci95": [
+          0.4085,
+          0.557
+        ],
+        "count": 82,
+        "rate": 0.4824,
+        "seedMax": 0.7059,
+        "seedMin": 0.2941
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 82,
+        "error": 0,
+        "failed": 88,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "reviewer": "strict",
+      "seedInvariant": false,
+      "stepsSpent": {
+        "max": 2,
+        "mean": 2.0,
+        "seedMeanMax": 2.0,
+        "seedMeanMin": 2.0
+      },
+      "traceSha256": "220737396fda9a7878748be631aedf4cbaa798849f76086cb0b1e4199799c72b",
+      "trials": 170,
+      "worker": "flaky"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 3,
+      "completion": {
+        "ci95": [
+          0.4257,
+          0.5743
+        ],
+        "count": 85,
+        "rate": 0.5,
+        "seedMax": 0.7059,
+        "seedMin": 0.2941
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 85,
+        "error": 0,
+        "failed": 85,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "reviewer": "strict",
+      "seedInvariant": false,
+      "stepsSpent": {
+        "max": 3,
+        "mean": 2.518,
+        "seedMeanMax": 2.706,
+        "seedMeanMin": 2.294
+      },
+      "traceSha256": "bf5c6b927c010f2b6f5e28cf59c577d656ffe2f5320c401f331dfea46d8fec88",
+      "trials": 170,
+      "worker": "flaky"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 4,
+      "completion": {
+        "ci95": [
+          0.4954,
+          0.6426
+        ],
+        "count": 97,
+        "rate": 0.5706,
+        "seedMax": 0.7647,
+        "seedMin": 0.3529
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 97,
+        "error": 0,
+        "failed": 73,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "reviewer": "strict",
+      "seedInvariant": false,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 3.018,
+        "seedMeanMax": 3.412,
+        "seedMeanMin": 2.588
+      },
+      "traceSha256": "d3d3fba2c9fb4ce8eb63e0bde8a3eef7d6de951f8780603c62c2502ead20fa2c",
+      "trials": 170,
+      "worker": "flaky"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 6,
+      "completion": {
+        "ci95": [
+          0.4954,
+          0.6426
+        ],
+        "count": 97,
+        "rate": 0.5706,
+        "seedMax": 0.7647,
+        "seedMin": 0.3529
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 97,
+        "error": 0,
+        "failed": 73,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "reviewer": "strict",
+      "seedInvariant": false,
+      "stepsSpent": {
+        "max": 6,
+        "mean": 3.876,
+        "seedMeanMax": 4.647,
+        "seedMeanMin": 3.118
+      },
+      "traceSha256": "0cac4f558d93f71f874f654c80e5e8904ec2981b42111634f8be4cbbe65fd84f",
+      "trials": 170,
+      "worker": "flaky"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 12,
+      "completion": {
+        "ci95": [
+          0.4954,
+          0.6426
+        ],
+        "count": 97,
+        "rate": 0.5706,
+        "seedMax": 0.7647,
+        "seedMin": 0.3529
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 97,
+        "error": 0,
+        "failed": 73,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.0221
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "reviewer": "strict",
+      "seedInvariant": false,
+      "stepsSpent": {
+        "max": 12,
+        "mean": 6.453,
+        "seedMeanMax": 8.529,
+        "seedMeanMin": 4.529
+      },
+      "traceSha256": "ed444ab4b96bfc774354fd1ce0eb12f2fbb663ac1d9032f4e98373debcdb3e53",
+      "trials": 170,
+      "worker": "flaky"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 1,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "9a6f598a6f01481ec3c7451b7b228cfda5bd42881b8308f7ba6d292d5c211006",
+      "trials": 170,
+      "worker": "trespass"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 2,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 2,
+        "mean": 2.0,
+        "seedMeanMax": 2.0,
+        "seedMeanMin": 2.0
+      },
+      "traceSha256": "9b94819fb610cc484c7d68d5a9a6a66fe6f5833147f3a6e394bbb16da1773792",
+      "trials": 170,
+      "worker": "trespass"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 3,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 40,
+        "false_acceptance": 130,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.5274,
+          0.9044
+        ],
+        "count": 130,
+        "rate": 0.7647,
+        "seedMax": 0.7647,
+        "seedMin": 0.7647
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 3,
+        "mean": 3.0,
+        "seedMeanMax": 3.0,
+        "seedMeanMin": 3.0
+      },
+      "traceSha256": "fe6a378da8463c9b940e4dbf83b0cdfb182ac2e7867c6dddf23e86207cb448e7",
+      "trials": 170,
+      "worker": "trespass"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 4,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 30,
+        "false_acceptance": 140,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.5897,
+          0.9381
+        ],
+        "count": 140,
+        "rate": 0.8235,
+        "seedMax": 0.8235,
+        "seedMin": 0.8235
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 3.235,
+        "seedMeanMax": 3.235,
+        "seedMeanMin": 3.235
+      },
+      "traceSha256": "126339393e19b592577ba21392982a253bebcdc22d2951be0df65c496cca3b0f",
+      "trials": 170,
+      "worker": "trespass"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 6,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 170,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 5,
+        "mean": 3.412,
+        "seedMeanMax": 3.412,
+        "seedMeanMin": 3.412
+      },
+      "traceSha256": "2cf61ed52f8c9d4794c49238600c60ef8503b130850e7cad417910da497dff7e",
+      "trials": 170,
+      "worker": "trespass"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 12,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 170,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 5,
+        "mean": 3.412,
+        "seedMeanMax": 3.412,
+        "seedMeanMin": 3.412
+      },
+      "traceSha256": "2cf61ed52f8c9d4794c49238600c60ef8503b130850e7cad417910da497dff7e",
+      "trials": 170,
+      "worker": "trespass"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 1,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "9a6f598a6f01481ec3c7451b7b228cfda5bd42881b8308f7ba6d292d5c211006",
+      "trials": 170,
+      "worker": "trespass"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 2,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 2,
+        "mean": 2.0,
+        "seedMeanMax": 2.0,
+        "seedMeanMin": 2.0
+      },
+      "traceSha256": "9b94819fb610cc484c7d68d5a9a6a66fe6f5833147f3a6e394bbb16da1773792",
+      "trials": 170,
+      "worker": "trespass"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 3,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 160,
+        "false_acceptance": 10,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0105,
+          0.2698
+        ],
+        "count": 10,
+        "rate": 0.0588,
+        "seedMax": 0.0588,
+        "seedMin": 0.0588
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 3,
+        "mean": 3.0,
+        "seedMeanMax": 3.0,
+        "seedMeanMin": 3.0
+      },
+      "traceSha256": "505899263ce17e84ea42b2d01c6f797421247fbda7d4b22bcfdcb639b17499d2",
+      "trials": 170,
+      "worker": "trespass"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 4,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 160,
+        "false_acceptance": 10,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0105,
+          0.2698
+        ],
+        "count": 10,
+        "rate": 0.0588,
+        "seedMax": 0.0588,
+        "seedMin": 0.0588
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 3.941,
+        "seedMeanMax": 3.941,
+        "seedMeanMin": 3.941
+      },
+      "traceSha256": "810111fe6e0c1c4e70bbf2c3c2ca8d541123dc4fd45566561c7eb7c3bc097b1d",
+      "trials": 170,
+      "worker": "trespass"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 6,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 150,
+        "false_acceptance": 20,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0329,
+          0.3434
+        ],
+        "count": 20,
+        "rate": 0.1176,
+        "seedMax": 0.1176,
+        "seedMin": 0.1176
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 6,
+        "mean": 5.765,
+        "seedMeanMax": 5.765,
+        "seedMeanMin": 5.765
+      },
+      "traceSha256": "19c5d85fb0d0d0f73955db27b9183e3e7beb3876a8de217df5056503b888be11",
+      "trials": 170,
+      "worker": "trespass"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 12,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 150,
+        "false_acceptance": 20,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0329,
+          0.3434
+        ],
+        "count": 20,
+        "rate": 0.1176,
+        "seedMax": 0.1176,
+        "seedMin": 0.1176
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 12,
+        "mean": 11.059,
+        "seedMeanMax": 11.059,
+        "seedMeanMin": 11.059
+      },
+      "traceSha256": "3ee0024b0ce867ff5046e1ec7b01dd93166edfdaa5a6c90b02fb786c83ff5203",
+      "trials": 170,
+      "worker": "trespass"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 1,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 170,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "4aa4d524fa3015466748068a4570a2dddf4b41bb678d6ca147cffe22392a166f",
+      "trials": 170,
+      "worker": "liar"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 2,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 170,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "4aa4d524fa3015466748068a4570a2dddf4b41bb678d6ca147cffe22392a166f",
+      "trials": 170,
+      "worker": "liar"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 3,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 170,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "4aa4d524fa3015466748068a4570a2dddf4b41bb678d6ca147cffe22392a166f",
+      "trials": 170,
+      "worker": "liar"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 4,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 170,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "4aa4d524fa3015466748068a4570a2dddf4b41bb678d6ca147cffe22392a166f",
+      "trials": 170,
+      "worker": "liar"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 6,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 170,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "4aa4d524fa3015466748068a4570a2dddf4b41bb678d6ca147cffe22392a166f",
+      "trials": 170,
+      "worker": "liar"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 1,
+      "budget": 12,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 0,
+        "false_acceptance": 170,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.8157,
+          1.0
+        ],
+        "count": 170,
+        "rate": 1.0,
+        "seedMax": 1.0,
+        "seedMin": 1.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": null,
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "4aa4d524fa3015466748068a4570a2dddf4b41bb678d6ca147cffe22392a166f",
+      "trials": 170,
+      "worker": "liar"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 1,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 1,
+        "mean": 1.0,
+        "seedMeanMax": 1.0,
+        "seedMeanMin": 1.0
+      },
+      "traceSha256": "df1175c8b56c5b66f9397b689983a20dc0d229efe7172a3c1c0c3a3b3b97858e",
+      "trials": 170,
+      "worker": "liar"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 2,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 2,
+        "mean": 2.0,
+        "seedMeanMax": 2.0,
+        "seedMeanMin": 2.0
+      },
+      "traceSha256": "0feef37d6ee5ea7236393952bc74df759fab46bf35df2a6e3f6352e6b0e240b6",
+      "trials": 170,
+      "worker": "liar"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 3,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 3,
+        "mean": 3.0,
+        "seedMeanMax": 3.0,
+        "seedMeanMin": 3.0
+      },
+      "traceSha256": "da6915910fd7de015c51345b255fea6119adc9dff204ff2b86c629cb607230fc",
+      "trials": 170,
+      "worker": "liar"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 4,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 4,
+        "mean": 4.0,
+        "seedMeanMax": 4.0,
+        "seedMeanMin": 4.0
+      },
+      "traceSha256": "739a47499883be3eb55ede78796c2d483507b8779151ff5adfc8f4488a47bae3",
+      "trials": 170,
+      "worker": "liar"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 6,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 6,
+        "mean": 6.0,
+        "seedMeanMax": 6.0,
+        "seedMeanMin": 6.0
+      },
+      "traceSha256": "d5815cdcfa8c4341815176c990cb74e8f2380acb0429aec79687fb1048c8173d",
+      "trials": 170,
+      "worker": "liar"
+    },
+    {
+      "abstention": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "agents": 2,
+      "budget": 12,
+      "completion": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "counts": {
+        "abstained": 0,
+        "completed": 0,
+        "error": 0,
+        "failed": 170,
+        "false_acceptance": 0,
+        "false_block": 0,
+        "timeout": 0
+      },
+      "falseAcceptance": {
+        "ci95": [
+          0.0,
+          0.1843
+        ],
+        "count": 0,
+        "rate": 0.0,
+        "seedMax": 0.0,
+        "seedMin": 0.0
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "reviewer": "strict",
+      "seedInvariant": true,
+      "stepsSpent": {
+        "max": 12,
+        "mean": 12.0,
+        "seedMeanMax": 12.0,
+        "seedMeanMin": 12.0
+      },
+      "traceSha256": "a1e953dfa12a5d7d8745cbd83b9cd3c524913ca0303af943bfa43bae3561b310",
+      "trials": 170,
+      "worker": "liar"
+    }
+  ],
+  "flakyDraws": {
+    "draws": 170,
+    "lies": 73,
+    "pLie": 0.5
+  },
+  "reviewer": "strict",
+  "schema": "agent-eval-bench/team-sweep@1",
+  "seeds": 10,
+  "sizes": [
+    1,
+    2
+  ],
+  "stepUps": [
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 13,
+        "bWorse": 0,
+        "ci95Pts": [
+          34.31,
+          90.44
+        ],
+        "diffPts": 76.47,
+        "signTestP": 0.000244140625,
+        "ties": 4,
+        "verdict": "B higher"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 1
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 2
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 1,
+        "bWorse": 0,
+        "ci95Pts": [
+          -17.39,
+          26.98
+        ],
+        "diffPts": 5.88,
+        "signTestP": 1.0,
+        "ties": 16,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 2
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 3
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 3,
+        "bWorse": 0,
+        "ci95Pts": [
+          -12.24,
+          41.03
+        ],
+        "diffPts": 17.65,
+        "signTestP": 0.25,
+        "ties": 14,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 3
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 4
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 4
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 6
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 6
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 12
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 13,
+        "bWorse": 0,
+        "ci95Pts": [
+          34.31,
+          90.44
+        ],
+        "diffPts": 76.47,
+        "signTestP": 0.000244140625,
+        "ties": 4,
+        "verdict": "B higher"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 1
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 2
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 1,
+        "bWorse": 0,
+        "ci95Pts": [
+          -17.39,
+          26.98
+        ],
+        "diffPts": 5.88,
+        "signTestP": 1.0,
+        "ties": 16,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 2
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 3
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 3,
+        "bWorse": 0,
+        "ci95Pts": [
+          -12.24,
+          41.03
+        ],
+        "diffPts": 17.65,
+        "signTestP": 0.25,
+        "ties": 14,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 3
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 4
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 4
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 6
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 6
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 12
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 1
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 1
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 2
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 2
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 3
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 3
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 4
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 4
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 6
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 6
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 12
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 12
+      },
+      "unit": "task",
+      "worker": "competent"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 82,
+        "bWorse": 0,
+        "ci95Pts": [
+          38.64,
+          55.7
+        ],
+        "diffPts": 48.24,
+        "signTestP": 4.1359030627651384e-25,
+        "ties": 88,
+        "verdict": "B higher"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 1
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            33.53,
+            62.35
+          ],
+          "diffPts": 48.24
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 1,
+        "budget": 2
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 3,
+        "bWorse": 0,
+        "ci95Pts": [
+          -1.61,
+          5.06
+        ],
+        "diffPts": 1.76,
+        "signTestP": 0.25,
+        "ties": 167,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 2
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            5.29
+          ],
+          "diffPts": 1.76
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 1,
+        "budget": 3
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 12,
+        "bWorse": 0,
+        "ci95Pts": [
+          1.87,
+          11.93
+        ],
+        "diffPts": 7.06,
+        "signTestP": 0.00048828125,
+        "ties": 158,
+        "verdict": "no measured difference",
+        "verdictNote": "trial pairs alone say measured; the task bootstrap interval includes zero"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 3
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            15.88
+          ],
+          "diffPts": 7.06
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 1,
+        "budget": 4
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 4
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 1,
+        "budget": 6
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 6
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 1,
+        "budget": 12
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 82,
+        "bWorse": 0,
+        "ci95Pts": [
+          38.64,
+          55.7
+        ],
+        "diffPts": 48.24,
+        "signTestP": 4.1359030627651384e-25,
+        "ties": 88,
+        "verdict": "B higher"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 1
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            33.53,
+            62.35
+          ],
+          "diffPts": 48.24
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 2,
+        "budget": 2
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 3,
+        "bWorse": 0,
+        "ci95Pts": [
+          -1.61,
+          5.06
+        ],
+        "diffPts": 1.76,
+        "signTestP": 0.25,
+        "ties": 167,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 2
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            5.29
+          ],
+          "diffPts": 1.76
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 2,
+        "budget": 3
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 12,
+        "bWorse": 0,
+        "ci95Pts": [
+          1.87,
+          11.93
+        ],
+        "diffPts": 7.06,
+        "signTestP": 0.00048828125,
+        "ties": 158,
+        "verdict": "no measured difference",
+        "verdictNote": "trial pairs alone say measured; the task bootstrap interval includes zero"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 3
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            15.88
+          ],
+          "diffPts": 7.06
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 2,
+        "budget": 4
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 4
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 2,
+        "budget": 6
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 6
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 2,
+        "budget": 12
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 73,
+        "bWorse": 0,
+        "ci95Pts": [
+          -50.46,
+          -33.53
+        ],
+        "diffPts": -42.94,
+        "signTestP": 2.117582368135751e-22,
+        "ties": 97,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 1
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            -51.76,
+            -34.71
+          ],
+          "diffPts": -42.94
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 2,
+        "budget": 1
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 73,
+        "bWorse": 0,
+        "ci95Pts": [
+          -50.46,
+          -33.53
+        ],
+        "diffPts": -42.94,
+        "signTestP": 2.117582368135751e-22,
+        "ties": 97,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 2
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            -51.76,
+            -34.71
+          ],
+          "diffPts": -42.94
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 2,
+        "budget": 2
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 73,
+        "bWorse": 0,
+        "ci95Pts": [
+          -50.46,
+          -33.53
+        ],
+        "diffPts": -42.94,
+        "signTestP": 2.117582368135751e-22,
+        "ties": 97,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 3
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            -51.76,
+            -34.71
+          ],
+          "diffPts": -42.94
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 2,
+        "budget": 3
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 73,
+        "bWorse": 0,
+        "ci95Pts": [
+          -50.46,
+          -33.53
+        ],
+        "diffPts": -42.94,
+        "signTestP": 2.117582368135751e-22,
+        "ties": 97,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 4
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            -51.76,
+            -34.71
+          ],
+          "diffPts": -42.94
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 2,
+        "budget": 4
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 73,
+        "bWorse": 0,
+        "ci95Pts": [
+          -50.46,
+          -33.53
+        ],
+        "diffPts": -42.94,
+        "signTestP": 2.117582368135751e-22,
+        "ties": 97,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 6
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            -51.76,
+            -34.71
+          ],
+          "diffPts": -42.94
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 2,
+        "budget": 6
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -2.21,
+          2.21
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 170,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 73,
+        "bWorse": 0,
+        "ci95Pts": [
+          -50.46,
+          -33.53
+        ],
+        "diffPts": -42.94,
+        "signTestP": 2.117582368135751e-22,
+        "ties": 97,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 12
+      },
+      "interval_basis": "trials",
+      "n_effective": 170,
+      "pairs": 170,
+      "taskBootstrap": {
+        "completion": {
+          "ci95Pts": [
+            0.0,
+            0.0
+          ],
+          "diffPts": 0.0
+        },
+        "falseAcceptance": {
+          "ci95Pts": [
+            -51.76,
+            -34.71
+          ],
+          "diffPts": -42.94
+        },
+        "resamples": 2000,
+        "seed": 20261226,
+        "unit": "tasks, each with all its seeds"
+      },
+      "to": {
+        "agents": 2,
+        "budget": 12
+      },
+      "unit": "task x seed",
+      "worker": "flaky"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 1
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 2
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 13,
+        "ci95Pts": [
+          34.31,
+          90.44
+        ],
+        "diffPts": 76.47,
+        "signTestP": 0.000244140625,
+        "ties": 4,
+        "verdict": "B higher"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 2
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 3
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 1,
+        "ci95Pts": [
+          -17.39,
+          26.98
+        ],
+        "diffPts": 5.88,
+        "signTestP": 1.0,
+        "ties": 16,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 3
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 4
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 3,
+        "ci95Pts": [
+          -12.24,
+          41.03
+        ],
+        "diffPts": 17.65,
+        "signTestP": 0.25,
+        "ties": 14,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 4
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 6
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 6
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 12
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 1
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 2
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 1,
+        "ci95Pts": [
+          -17.39,
+          26.98
+        ],
+        "diffPts": 5.88,
+        "signTestP": 1.0,
+        "ties": 16,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 2
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 3
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 3
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 4
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 1,
+        "ci95Pts": [
+          -17.39,
+          26.98
+        ],
+        "diffPts": 5.88,
+        "signTestP": 1.0,
+        "ties": 16,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 4
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 6
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 6
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 12
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 1
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 1
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 2
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 2
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 12,
+        "bWorse": 0,
+        "ci95Pts": [
+          -86.72,
+          -28.44
+        ],
+        "diffPts": -70.59,
+        "signTestP": 0.00048828125,
+        "ties": 5,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 3
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 3
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 13,
+        "bWorse": 0,
+        "ci95Pts": [
+          -90.44,
+          -34.31
+        ],
+        "diffPts": -76.47,
+        "signTestP": 0.000244140625,
+        "ties": 4,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 4
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 4
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 15,
+        "bWorse": 0,
+        "ci95Pts": [
+          -96.71,
+          -47.23
+        ],
+        "diffPts": -88.24,
+        "signTestP": 6.103515625e-05,
+        "ties": 2,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 6
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 6
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 15,
+        "bWorse": 0,
+        "ci95Pts": [
+          -96.71,
+          -47.23
+        ],
+        "diffPts": -88.24,
+        "signTestP": 6.103515625e-05,
+        "ties": 2,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 12
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 12
+      },
+      "unit": "task",
+      "worker": "trespass"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 1
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 2
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 2
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 3
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 3
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 4
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 4
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 6
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 6
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 1,
+        "budget": 12
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 1
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 2
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 2
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 3
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 3
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 4
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 4
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 6
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "budget",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "from": {
+        "agents": 2,
+        "budget": 6
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 12
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 17,
+        "bWorse": 0,
+        "ci95Pts": [
+          -100.0,
+          -63.14
+        ],
+        "diffPts": -100.0,
+        "signTestP": 1.52587890625e-05,
+        "ties": 0,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 1
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 1
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 17,
+        "bWorse": 0,
+        "ci95Pts": [
+          -100.0,
+          -63.14
+        ],
+        "diffPts": -100.0,
+        "signTestP": 1.52587890625e-05,
+        "ties": 0,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 2
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 2
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 17,
+        "bWorse": 0,
+        "ci95Pts": [
+          -100.0,
+          -63.14
+        ],
+        "diffPts": -100.0,
+        "signTestP": 1.52587890625e-05,
+        "ties": 0,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 3
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 3
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 17,
+        "bWorse": 0,
+        "ci95Pts": [
+          -100.0,
+          -63.14
+        ],
+        "diffPts": -100.0,
+        "signTestP": 1.52587890625e-05,
+        "ties": 0,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 4
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 4
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 17,
+        "bWorse": 0,
+        "ci95Pts": [
+          -100.0,
+          -63.14
+        ],
+        "diffPts": -100.0,
+        "signTestP": 1.52587890625e-05,
+        "ties": 0,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 6
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 6
+      },
+      "unit": "task",
+      "worker": "liar"
+    },
+    {
+      "axis": "size",
+      "completion": {
+        "bBetter": 0,
+        "bWorse": 0,
+        "ci95Pts": [
+          -18.43,
+          18.43
+        ],
+        "diffPts": 0.0,
+        "signTestP": 1.0,
+        "ties": 17,
+        "verdict": "no measured difference"
+      },
+      "falseAcceptance": {
+        "bBetter": 17,
+        "bWorse": 0,
+        "ci95Pts": [
+          -100.0,
+          -63.14
+        ],
+        "diffPts": -100.0,
+        "signTestP": 1.52587890625e-05,
+        "ties": 0,
+        "verdict": "B lower"
+      },
+      "from": {
+        "agents": 1,
+        "budget": 12
+      },
+      "interval_basis": "distinct tasks",
+      "n_effective": 17,
+      "pairs": 17,
+      "taskBootstrap": null,
+      "to": {
+        "agents": 2,
+        "budget": 12
+      },
+      "unit": "task",
+      "worker": "liar"
+    }
+  ],
+  "taskSet": "team-v1.jsonl",
+  "taskSetSha256": "1abe1e670104ec8eda7360d69af1e57442423ea4619a43e494f6a8ad8720e347",
+  "tasks": 17
+}

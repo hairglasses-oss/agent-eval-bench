@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0.0",
+  "repository": {
+    "name": "agent-eval-bench",
+    "organization": "hairglasses-oss",
+    "visibility": "public",
+    "license": "MIT",
+    "summary": "Score an agent-harness change against a fixed task set with exact paired statistics and fail-closed red controls. Suites: context compaction A/B, team completion, team size and budget sweep. Hook replay and MCP stdio conformance suites are planned."
+  },
+  "topics": [
+    "agent-evaluation",
+    "paired-statistics",
+    "red-controls",
+    "mcp",
+    "python"
+  ],
+  "plannedDomains": [
+    {
+      "id": "harness-ab",
+      "title": "Harness A/B: context policies",
+      "scope": "Fixed 30-task context suite, truncate vs compact policies, deterministic lookup reader plus external-command model, four-outcome grader, Wilson intervals and exact sign test, four red controls.",
+      "targetPaths": [
+        "bin/eval-bench",
+        "lib/eval_bench",
+        "fixtures/tasks",
+        "tools/gen_context_tasks.py",
+        "tests/test_eval_bench.py"
+      ],
+      "status": "implemented"
+    },
+    {
+      "id": "team-completion",
+      "title": "Team completion and size and budget sweep",
+      "scope": "17 fixed tasks, scripted worker and reviewer teams, hidden completion checks, false acceptance and abstention columns, paired comparison, and a sweep over team size and step budget.",
+      "targetPaths": [
+        "lib/eval_bench/team",
+        "tasks/team",
+        "tools/gen_team_tasks.py",
+        "tests/test_team.py",
+        "tests/test_team_sweep.py"
+      ],
+      "status": "implemented"
+    },
+    {
+      "id": "hooks-and-mcp-conformance",
+      "title": "Hook replay and MCP stdio conformance",
+      "scope": "Fixture-home replay for PreToolUse and PostToolUse hooks, MCP stdio framing conformance, deterministic red-control graders.",
+      "targetPaths": [
+        "bin",
+        "lib/eval_bench",
+        "fixtures/mcp",
+        "fixtures/hooks",
+        "tests"
+      ],
+      "status": "planned"
+    }
+  ],
+  "publicChecks": [
+    {
+      "id": "no-private-topology",
+      "description": "No private hostnames, private IPv4 ranges or developer home paths in tracked files.",
+      "verificationGate": "./bin/gate --json"
+    },
+    {
+      "id": "offline-red-controls",
+      "description": "Run unit suites and fail-closed red controls with closed stdin and no network access.",
+      "verificationGate": "./bin/gate --json"
+    }
+  ],
+  "exclusions": {
+    "hardExclusions": [
+      "Private host maps, private network topology and local credentials",
+      "Third-party proprietary source files"
+    ],
+    "antiBloatRules": [
+      "Reject more than 8 ungrouped MCP tools without verb dispatch",
+      "Reject dated backup copies and untested wrapper scripts"
+    ]
+  },
+  "releaseChecks": [
+    "./bin/gate --json"
+  ],
+  "plannedMcpTools": [
+    "bench_list_suites",
+    "bench_verify_trace",
+    "bench_check_fixture"
+  ]
+}

@@ -1,0 +1,30 @@
+# hairglasses-oss/agent-eval-bench
+
+> Status: incubating (open-source evaluation harness, MIT)
+> Summary: Score an agent-harness change against a fixed task set with exact paired statistics and fail-closed red controls. First suite: context compaction A/B.
+
+## Governance & Contracts
+- License: MIT ([LICENSE](LICENSE))
+- Security: private vulnerability reporting first ([SECURITY.md](SECURITY.md)), maintainer address as fallback
+- AI Policy: [AI_POLICY.md](AI_POLICY.md)
+- Contributing & Support: [CONTRIBUTING.md](CONTRIBUTING.md), [SUPPORT.md](SUPPORT.md)
+- Manifest: [REPO_MANIFEST.json](REPO_MANIFEST.json)
+
+## CLI (built)
+- `eval-bench controls --tasks FILE`: run the four red controls; exit 3 if any fails.
+- `eval-bench run --tasks FILE --policy full|truncate|compact --budget N [--json]`: score one policy.
+- `eval-bench ab --tasks FILE --a P --b P [--fail-if-worse]`: paired A/B with exact sign test; exit 2 if B is significantly worse.
+- `eval-bench compare A.json B.json`: compare saved runs; exit 4 if task sets differ.
+- `--model command --cmd "CMD"`: real-model runs; prompt on stdin, isolated HOME unless `--keep-home`.
+- `--out FILE` writes only with `--apply`.
+
+## Team completion suite (built)
+- `eval-bench team-controls --tasks tasks/team/team-v1.jsonl`: red controls on the task set; exit 3 if any fails.
+- `eval-bench team-run --tasks FILE [--config worker+reviewer ...] [--seeds N] [--json|--md]`: scripted worker and reviewer teams; outcomes completed, false_acceptance, false_block, abstained, failed, timeout, error.
+- `eval-bench team-compare --tasks FILE --a CFG --b CFG [--fail-if-worse]`: paired exact sign test on completion and false acceptance; exit 2 if B is significantly worse.
+- `eval-bench team-sweep --tasks FILE [--worker W ...] [--size 1|2 ...] [--budget N ...] [--seeds N] [--json|--md]`: scripted-only sweep of team size (worker alone, worker plus reviewer) and worker step budget; paired step-ups say `no measured difference` when the data cannot tell.
+- Real agents plug in through `EVAL_BENCH_TEAM_WORKER_CMD` / `EVAL_BENCH_TEAM_REVIEWER_CMD` (off by default).
+
+## Planned (not built)
+- `eval-bench run --suite hooks`, `eval-bench fuzz-mcp <server-cmd>`.
+- MCP tools: `bench_list_suites`, `bench_verify_trace`, `bench_check_fixture`.

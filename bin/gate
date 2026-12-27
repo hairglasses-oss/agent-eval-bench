@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+GENERIC_HOME_USERS = {"user", "runner", "example", "dev", "alice", "bob"}
+EXTRA_TERMS = [t.strip().lower() for t in os.environ.get("EVAL_BENCH_FORBIDDEN_TERMS", "").split(",") if t.strip()]
+HOME_PATH = re.compile("/" + r"(?:home|Users)/([A-Za-z0-9._-]+)/")
+
+
+def is_forbidden_line(line: str) -> str | None:
+    low = line.lower()
+    if any(term in low for term in EXTRA_TERMS):
+        return "forbidden_term"
+    for match in HOME_PATH.finditer(line):
+        if match.group(1).lower() not in GENERIC_HOME_USERS:
+            return "developer_home_path"
+    if re.search(r"\b192\.168\.\d+\.\d+\b", line) or re.search(r"\b10\.\d+\.\d+\.\d+\b", line):
+        return "rfc1918_ip"
+    if ("BEGIN " + "PRIVATE KEY") in line:
+        return "private_key_header"
+    return None
+
+
+def main() -> int:
+    as_json = "--json" in sys.argv[1:]
+    findings = []
+
+    manifest_path = ROOT / "REPO_MANIFEST.json"
+    try:
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        for req in ("schemaVersion", "repository", "plannedDomains", "publicChecks", "exclusions", "releaseChecks"):
+            if not manifest.get(req):
+                findings.append(f"manifest_missing_{req}")
+    except Exception as exc:
+        findings.append(f"manifest_parse_error:{exc}")
+
+    mirrors = ["AGENTS.md", "CLAUDE.md", "GEMINI.md"]
+    digests = set()
+    for m in mirrors:
+        p = ROOT / m
+        if not p.is_file():
+            findings.append(f"missing_mirror:{m}")
+        else:
+            digests.add(hashlib.sha256(p.read_bytes()).hexdigest())
+    if len(digests) > 1:
+        findings.append("mirror_parity_mismatch")
+
+    llms = ROOT / "llms.txt"
+    if not llms.is_file() or llms.stat().st_size > 6144:
+        findings.append("llms_txt_invalid_or_oversized")
+
+    sec = ROOT / "SECURITY.md"
+    if not sec.is_file() or "mitch@hairglasses.studio" not in sec.read_text(encoding="utf-8"):
+        findings.append("security_md_contact_missing")
+
+    for dirpath, dirnames, filenames in os.walk(ROOT, followlinks=False):
+        dirnames[:] = [d for d in dirnames if d not in (".git", "node_modules")]
+        if ".github" in dirnames:
+            findings.append("unexpected_github_dir")
+        for fn in filenames:
+            fp = Path(dirpath) / fn
+            if fp.is_symlink():
+                findings.append(f"symlink_forbidden:{fp.name}")
+                continue
+            if fp.name in ("bin/gate", "gate") or fp.suffix in (".md", ".json", ".txt", ".mjs", ".py", ".sh"):
+                try:
+                    txt = fp.read_text(encoding="utf-8")
+                except UnicodeDecodeError:
+                    continue
+                for idx, line in enumerate(txt.splitlines(), 1):
+                    reason = is_forbidden_line(line)
+                    if reason and fp.name not in ("gate", "governance.test.mjs"):
+                        findings.append(f"{reason}:{fp.relative_to(ROOT)}:{idx}")
+
+    node_test_res = {"ran": False, "exitCode": 0}
+    test_file = ROOT / "tests" / "governance.test.mjs"
+    if test_file.is_file() and shutil.which("node"):
+        proc = subprocess.run(
+            ["node", "--test", str(test_file)],
+            cwd=str(ROOT),
+            stdin=subprocess.DEVNULL,
+            capture_output=True,
+            text=True,
+        )
+        node_test_res = {"ran": True, "exitCode": proc.returncode}
+        if proc.returncode != 0:
+            findings.append(f"node_tests_failed:{proc.returncode}:{proc.stderr[-300:]}")
+
+    py_test_res = {"ran": False, "exitCode": 0}
+    if (ROOT / "tests" / "test_eval_bench.py").is_file():
+        proc = subprocess.run(
+            [sys.executable, "-I", "-m", "unittest", "discover", "-s", str(ROOT / "tests")],
+            cwd=str(ROOT),
+            stdin=subprocess.DEVNULL,
+            capture_output=True,
+            text=True,
+        )
+        py_test_res = {"ran": True, "exitCode": proc.returncode}
+        if proc.returncode != 0:
+            findings.append(f"python_tests_failed:{proc.returncode}:{proc.stderr[-300:]}")
+
+    payload = {
+        "repo": ROOT.name,
+        "status": "PASS" if not findings else "FAIL",
+        "exitCode": 0 if not findings else 1,
+        "findings": findings,
+        "nodeTests": node_test_res,
+        "pythonTests": py_test_res,
+    }
+    if as_json:
+        print(json.dumps(payload, indent=2))
+    else:
+        print(f"{payload['status']}: {len(findings)} findings")
+    return 0 if not findings else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
