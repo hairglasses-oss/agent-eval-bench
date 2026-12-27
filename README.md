@@ -36,7 +36,7 @@ Compaction wins 10 tasks and loses none, but it also turns 5 "I don't know" answ
 | Policies | `lib/eval_bench/policies.py` | The harness change under test: `full` (upper bound), `truncate`, `compact`. Budget is in words, so results do not depend on a tokenizer. |
 | Models | `lib/eval_bench/models.py` | `lookup` is a deterministic reader that can only answer from the context it was given, so policy differences show up with zero API calls. `command` pipes the prompt to any CLI (stdin in, answer out) for real-model runs. |
 | Grader | `lib/eval_bench/grade.py` | Four outcomes: `pass`, `wrong` (a forbidden, e.g. stale, value), `missing`, `error`. An error is never a pass. |
-| Stats | `lib/eval_bench/stats.py` | Wilson 95% interval per run; exact two-sided sign test (McNemar) on discordant pairs between runs. |
+| Stats | `lib/eval_bench/stats.py` | Wilson 95% interval per run; exact two-sided sign test (McNemar) on discordant pairs between runs. Formulas, limits and what the numbers do not show: [docs/methodology.md](docs/methodology.md). |
 | Controls | `lib/eval_bench/runner.py` | Run before any score is printed. If one fails, the command exits `3` and prints no score. |
 
 ### Red controls
