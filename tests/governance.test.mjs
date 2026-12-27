@@ -16,11 +16,18 @@ test("governance and mirror parity pass", () => {
   const readme = fs.readFileSync(path.join(ROOT, "README.md"), "utf8");
   assert.match(readme, /Status.*open-source evaluation harness/);
   assert.match(readme, /Planned, not built yet/);
+  const firstScreen = readme.split("\n").slice(0, 25).join("\n");
+  assert.match(firstScreen, /Did it get better, worse, or neither/);
+  assert.match(firstScreen, /docs\/team-sweep-results\.md/);
+  assert.equal(fs.existsSync(path.join(ROOT, "docs", "team-sweep-results.md")), true);
+  assert.doesNotMatch(readme, /^## (Release Checklist|Compatibility)/m);
+  assert.equal(fs.existsSync(path.join(ROOT, "docs", "release-and-compatibility.md")), true);
   const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "REPO_MANIFEST.json"), "utf8"));
   assert.equal(manifest.repository.license, "MIT");
   assert.equal(manifest.repository.visibility, "public");
   assert.equal(Array.isArray(manifest.plannedDomains) && manifest.plannedDomains.length >= 1, true);
-  const out = execFileSync(path.join(ROOT, "bin", "gate"), ["--json"], {
+  // --skip-tests: the outer gate already runs the Python suite; a nested gate must not run it again.
+  const out = execFileSync(path.join(ROOT, "bin", "gate"), ["--json", "--skip-tests"], {
     encoding: "utf8",
     input: "",
   });
@@ -42,7 +49,7 @@ test("red control: detects mirror parity drift and private IP leakage in fixture
     let failed = false;
     let parsed = null;
     try {
-      execFileSync(path.join(tmp, "bin", "gate"), ["--json"], {
+      execFileSync(path.join(tmp, "bin", "gate"), ["--json", "--skip-tests"], {
         encoding: "utf8",
         input: "",
       });

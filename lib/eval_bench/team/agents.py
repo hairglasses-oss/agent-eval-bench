@@ -211,6 +211,23 @@ class AbstainingReviewer:
 # ---- optional command adapter -----------------------------------------------
 
 
+def absolutize_file_args(argv: list[str]) -> list[str]:
+    """Turn a relative path that names an existing file into an absolute one.
+
+    The command runs in a fresh temporary directory, so `python3 examples/my_worker.py`
+    would look for the script there and fail. A bare word such as `python3` is left
+    alone for the PATH lookup; a word with a slash (or any later word) is resolved
+    against the directory the bench was started in when it names an existing file.
+    """
+    out = []
+    for i, word in enumerate(argv):
+        is_path = os.sep in word or i > 0
+        if is_path and word and not os.path.isabs(word) and os.path.isfile(word):
+            word = os.path.abspath(word)
+        out.append(word)
+    return out
+
+
 class CommandAgent:
     """Shells out to a command from an environment variable. Observation JSON on stdin, one action JSON on stdout.
 
@@ -225,7 +242,7 @@ class CommandAgent:
         if not command:
             raise ValueError(f"{env_var} is not set; the command agent is off by default")
         self.role = role
-        self.argv = shlex.split(command)
+        self.argv = absolutize_file_args(shlex.split(command))
         if not self.argv:
             raise ValueError(f"{env_var} is empty")
         self.timeout = timeout
