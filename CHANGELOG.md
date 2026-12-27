@@ -12,6 +12,7 @@ First public version. No tag has been created for it yet.
 - Team completion suite: `team-controls`, `team-run`, `team-compare` over `tasks/team/team-v1.jsonl` (17 tasks), with scripted workers and reviewers, seven outcome labels, fail-closed grading and an optional `command` adapter configured by `EVAL_BENCH_TEAM_WORKER_CMD` and `EVAL_BENCH_TEAM_REVIEWER_CMD`.
 - `team-sweep`: team size and worker step budget, with paired step-ups, a task-level bootstrap for the `flaky` worker, and the committed results in `docs/team-sweep-results.md`, `docs/team-sweep-results.json` and `docs/team-sweep-tables.md`.
 - `tools/gen_context_tasks.py` and `tools/gen_team_tasks.py` (task files reproduce byte for byte), `tools/show_run.py` (print a saved run) and `tools/plot_sweep.py` (redraw `docs/team-sweep-results.svg`).
+- `docs/extending.md` (add a policy and a suite) and `docs/release-and-compatibility.md`.
 - `docs/methodology.md` (formulas, limits), a terminal recording (`docs/demo.gif`, `docs/demo.tape`) and a pipeline diagram in the README.
 - `bin/gate`: governance checks, Node tests and Python tests. A GitHub Actions workflow runs it on every push and pull request, checks that the task file reproduces from its generator, and runs one red control (the gate must fail when a forbidden term is present).
 - `pyproject.toml` with a console script `eval-bench` (the same `eval_bench.cli:main` that `bin/eval-bench` calls) and no dependencies. Nothing is published to PyPI.
