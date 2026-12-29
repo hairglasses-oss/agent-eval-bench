@@ -72,7 +72,7 @@ The controls run first, so a broken task set stops the pipeline before any score
 
 | Part | File | What it does |
 | :--- | :--- | :--- |
-| Task set | `fixtures/tasks/context-v1.jsonl` | 30 conversations of about 1,800 words, each with one fact the final question asks about. Six kinds place and phrase that fact to expose a different trade-off. Regenerate byte-for-byte with `tools/gen_context_tasks.py`. |
+| Task set | `fixtures/tasks/context-v1.jsonl` | 30 conversations of about 2,050 words, each with one fact the final question asks about. Six kinds place and phrase that fact to expose a different trade-off. Regenerate byte-for-byte with `tools/gen_context_tasks.py`. |
 | Policies | `lib/eval_bench/policies.py` | The harness change under test: `full` (upper bound), `truncate`, `compact`. Budget is in words, so results do not depend on a tokenizer. |
 | Models | `lib/eval_bench/models.py` | `lookup` is a deterministic reader that can only answer from the context it was given, so policy differences show up with zero API calls. `command` pipes the prompt to any CLI (stdin in, answer out) for real-model runs. |
 | Grader | `lib/eval_bench/grade.py` | Four outcomes: `pass`, `wrong` (a forbidden, e.g. stale, value), `missing`, `error`. An error is never a pass. |
@@ -162,7 +162,7 @@ $ python3 tools/gen_team_tasks.py | diff - tasks/team/team-v1.jsonl && echo task
 
 The recording above is scripted agents only (no model is called). It is rendered from `docs/demo.tape` with [VHS](https://github.com/charmbracelet/vhs): from the repository root, run `vhs docs/demo.tape` (VHS needs `ttyd` and `ffmpeg` on the path).
 
-The quickstart commands take about 10 seconds. The result table below (5 seeds, 11 configurations) takes about 20 seconds more, and `python3 -m unittest discover -s tests -p test_team.py` about 30.
+The quickstart commands take about 10 seconds. The result table below (5 seeds, 11 configurations) takes about 20 seconds more, and `python3 -m unittest discover -s tests -p test_team.py` under two minutes.
 
 A configuration is `worker+reviewer`. Workers: `competent`, `liar` (claims done, does nothing), `stall` (never does anything), `trespass` (right fix, plus an edit to a protected file), `flaky` (competent or a liar on a seeded coin flip), `command`. Reviewers: `strict` (re-runs the checks it can see), `rubber` (accepts everything), `blocker` (rejects everything), `abstain`, `command`. `team-run` takes `--config` more than once; without it, it runs 11 scripted configurations. `team-compare --fail-if-worse` exits `2` when B is significantly worse than A on completion or on false acceptance.
 
